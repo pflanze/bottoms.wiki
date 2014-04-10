@@ -1,1 +1,1 @@
-Welcome to the bottoms wiki!
+Welcome to the Bottom-Scheme wiki!
