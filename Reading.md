@@ -93,7 +93,7 @@ VM implementation language candidates.
 ([Slate](http://slatelanguage.org/))
 (Forth: see 'Virtual machines')
 
-> <small>(<sup>1</sup> successor of [Qi](https://en.wikipedia.org/wiki/Qi_(programming_language)), after [Mark Tarver, creator of Qi, gives up](http://www.reddit.com/comments/96m23/mark_tarver_creator_of_qi_a_great_although_not/))</small>
+> <small>(<sup>1</sup> successor of [Qi](https://en.wikipedia.org/wiki/Qi_(programming_language)), after [Mark Tarver, creator of Qi, gives up](http://www.reddit.com/comments/96m23/mark_tarver_creator_of_qi_a_great_although_not/) and then resumes.)</small>
 
 > I could put all of the above in italics, as I have studied none deeply
   (although I know enough about their concepts to think they may be
