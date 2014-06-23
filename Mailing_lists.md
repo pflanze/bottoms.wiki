@@ -5,7 +5,7 @@ choose which one you send your messages to (don't send the same
 message to both).
 
 Anyone can read the public list archive
-**[here](http://bottoms.christianjaeger.ch/bottoms-public/).**
+**[here](http://bottoms.christianjaeger.ch/bottoms-public/)**, and send posts to [bottoms-public@bottoms.christianjaeger.ch](mailto:bottoms-public@bottoms.christianjaeger.ch).
 
 There's no archiving of the private list other than in its member's
 personal mail accounts. Please don't make any messages, or parts
