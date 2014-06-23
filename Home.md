@@ -8,7 +8,7 @@ this is about, read the [[Format]] page.
 The preferred way to read this site is the
 [bottoms.christianjaeger.ch](http://bottoms.christianjaeger.ch)
 website, as it lists the pages in a logical ordering in its header,
-and there are also a couple links using the custom "//foo.md" linking
+and there are also a few links using the custom "//foo.md" linking
 feature that Github doesn't know about.
 
 Here's the space to write down what we want to achieve, and perhaps,
