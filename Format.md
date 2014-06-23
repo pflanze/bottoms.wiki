@@ -105,7 +105,7 @@ Consider joining the London SICP Study Group (see below) if that could
 be beneficial for you.
 
 Don't hesitate to contact me to see whether I think you'll fit. You
-can also subscribe the [bottoms-public mailing
+can also subscribe to the [bottoms-public mailing
 list](//Mailing_lists.md) to stay current about our planning before
 deciding to join.
 
