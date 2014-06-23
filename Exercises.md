@@ -1,3 +1,5 @@
+See [[Format]] about what these are meant for.
+
 ## VML
 
 - Work out suggestions for VML to translate these to:
