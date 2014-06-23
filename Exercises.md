@@ -1,0 +1,64 @@
+## VML
+
+- Work out suggestions for VML to translate these to:
+
+        > (define (f x y)
+             (/ (* 10 (- x y)) y))
+        > (define (g x y)
+             (- (f x y) (* x y)))
+
+## Interpreters
+
+- Write a program in Scheme that interprets
+  [P′′](https://en.wikipedia.org/wiki/P%E2%80%B2%E2%80%B2) (which is a
+  subset of [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck) with
+  a slightly different syntax).
+
+  You could deviate from the notation of P′′ by writing `r*` instead
+  of `r'`.
+
+- Write a program (in Scheme) that interprets expressions in [Reverse
+  Polish
+  notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation). Rely
+  on Scheme's parser (`read`, or the repl or file loader) to read
+  expressions.
+
+  - Make it evaluate simple expressions like `5 1 2 + 4 * + 3 -`.
+
+  - Implement the `dup` word, which creates a duplicate of the last
+    value on the argument stack: evaluation of the program `1 2 dup`
+    should give a stack ending in `1 2 2`.
+
+  - Extend it with a `map` word, which takes a subprogram and a list
+    to operate on and generates a new list with the value that the
+    subprogram gives for each item in the original list.
+
+  - Extend it with a way for users to define words.
+
+  - Optional: implement a program (written either in that language, or
+    probably rather in Scheme) that translates a subset of Scheme to
+    that language.
+
+## Testing/proofs
+
+- (useful for [[S3C]]) Write a function |string.C-identifier| that
+  maps any Scheme symbol string to a corresponding valid C identifier
+  name string that doesn't clash with the string mapped from any other
+  Scheme symbol. Note that Scheme symbols can actually contain any
+  unicode character (if they are quoted using ||). Write test(s) that
+  show(s) that there are no clashes. (Optional: also write proof(s) to
+  show the same.) Plus: write the function in a way that generates
+  nicely human-readable C identifier equivalents to common naming
+  conventions in Scheme (or S3C) identifiers (like using the
+  characters '-' to join name parts, '\*' at the end for name
+  alternatives, '?' for predicates, '.' for 'fully qualified method
+  names', ':' for type classification, '!' for those consuming
+  arguments, '@' for unsafe, '#' for fully qualifying with namespace,
+  upper/lowercase characters, (also '\*', '/', '+', '-' in arithmetic
+  ops, although these will be prefixed with types like |int32:\*|
+  since S3C won't use C's generic arithmetic)).
+
+  Note: this may need some libraries that are to be written as part of
+  the S3C effort (or the SICP course (logic programming)), so don't
+  despair or spend too much time if you don't get this solved yet.
+

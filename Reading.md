@@ -1,0 +1,248 @@
+# Possibly interesting reading
+
+This is not a required reading list, just a list of possibly fitting
+material. Not everything is interesting for the same stages in the
+project (in fact the typing, math and proofs topics are probably just
+for what might come *after* the current curriculum). We definitely
+won't have time to explore everything on this list, but perhaps you
+find something that you want to read. If you do, why not tell us about
+the ideas afterwards (if any)?  (Could be anything from an informal
+recount to a real presentation, however you feel about it.)
+
+Feel free to make your own suggestions. If you do so, why not put your
+name behind it in parens so that others could chat to you about it?
+(The initial items without names are from Christian.)
+
+> I've put suggestions that I haven't studied myself yet (but
+  still think they might be interesting) in *italics*.
+  Christian.
+
+## Various
+
+*[To Dissect a Mockingbird: A Graphical Notation for the Lambda Calculus with Animated Reduction](https://news.ycombinator.com/item?id=7684210)*
+
+*[Lambda Diagrams](http://homepages.cwi.nl/~tromp/cl/diagrams.html)*
+
+[How Steve Wozniak Wrote BASIC for the Original Apple From Scratch](http://gizmodo.com/how-steve-wozniak-wrote-basic-for-the-original-apple-fr-1570573636/all)
+
+[Code is not literature](http://www.gigamonkeys.com/code-reading/)
+
+(*[Articles Every Programmer Should Read](http://javarevisited.blogspot.co.uk/2014/05/10-articles-every-programmer-must-read.html) ([HN](https://news.ycombinator.com/item?id=7743952))*)
+
+
+## Testing
+
+[How to Prevent the next Heartbleed](http://www.dwheeler.com/essays/heartbleed.html)
+
+[QuickCheck](https://en.wikipedia.org/wiki/QuickCheck) / ([Introduction to QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck1))
+
+([FreeSWITCH RaspberryPi GCC Compiler
+Bug](http://quentusrex.com/freeswitch-raspberrypi-gcc-compiler-bug.html):
+users pay if the compiler developers don't invest the time to
+'certify' their product.)
+
+
+## Concurrency
+
+*[CHESS](http://research.microsoft.com/en-us/projects/chess/)*
+
+(*[A (brief) retrospective on transactional memory](http://joeduffyblog.com/2010/01/03/a-brief-retrospective-on-transactional-memory/)*: good or bad article?
+[STM.NET versus Clojure STM](http://stackoverflow.com/questions/17280349/stm-net-versus-clojure-stm) (stackoverflow). [STM.NET Released!](http://blogs.msdn.com/b/stmteam/archive/2009/07/28/stm-net-released.aspx))
+
+
+## Input/output, sequencing
+
+*[Programming with Managed Time](http://research.microsoft.com/pubs/211297/managedtime.pdf) ([HN](https://news.ycombinator.com/item?id=7702796), [LtU](http://lambda-the-ultimate.org/node/4910))* 
+
+([Functional reactive programming](https://en.wikipedia.org/wiki/Functional_reactive_programming))
+
+[Actor model](https://en.wikipedia.org/wiki/Actor_model)
+
+(*[Communicating sequential processes](https://en.wikipedia.org/wiki/Communicating_Sequential_Processes)*; 
+[HN search](https://hn.algolia.com/?q=Communicating+Sequential+Processes#!/story/forever/0/Communicating%20Sequential%20Processes))
+
+
+## C
+
+[How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1)
+
+*([C-Reduce](http://embed.cs.utah.edu/creduce/))*
+
+([‘C and C++ in critical systems’](http://critical.eschertech.com/category/c-and-c-in-critical-systems/): various articles)
+
+
+## Programming languages
+
+[Rust](https://en.wikipedia.org/wiki/Rust_(programming_language)),
+[ATS](https://en.wikipedia.org/wiki/ATS_(programming_language)),
+[PreScheme](https://en.wikipedia.org/wiki/PreScheme)([paper](http://mumble.net/~kelsey/papers/prescheme.ps.gz), [other papers](http://www.coyotos.org/pipermail/bitc-dev/2004-October/000003.html)):
+VM implementation language candidates.
+
+*[VLISP](http://www.softwarepreservation.org/projects/LISP/vlisp/) for an old implementation in ASM, then its [own variant of PreScheme](http://repository.readscheme.org/ftp/papers/vlisp-lasc/prescheme.pdf).*
+
+[Idris](https://en.wikipedia.org/wiki/Idris_(programming_language))
+[Agda](https://en.wikipedia.org/wiki/Agda_(programming_language))
+[Cryptol](https://en.wikipedia.org/wiki/Cryptol)
+[Mezzo](http://protz.github.io/mezzo/)
+[Nimrod](http://nimrod-lang.org/)
+[Shen](http://www.shenlanguage.org/)<small><sup>1</sup></small>
+[Io](https://en.wikipedia.org/wiki/Io_(programming_language))
+[Erlang](https://en.wikipedia.org/wiki/Erlang_(programming_language))
+([Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)))
+([Clojure](https://en.wikipedia.org/wiki/Clojure))
+([Slate](http://slatelanguage.org/))
+(Forth: see 'Virtual machines')
+
+> <small>(<sup>1</sup> successor of [Qi](https://en.wikipedia.org/wiki/Qi_(programming_language)), after [Mark Tarver, creator of Qi, gives up](http://www.reddit.com/comments/96m23/mark_tarver_creator_of_qi_a_great_although_not/))</small>
+
+> I could put all of the above in italics, as I have studied none deeply
+  (although I know enough about their concepts to think they may be
+  relevant in some ways). Christian.
+
+([BitC](https://en.wikipedia.org/wiki/BitC): abandoned. Possibly
+interesting 'Retrospective Thoughts on BitC' mailing list posts.)
+
+([Rust for C++ programmers](http://featherweightmusings.blogspot.co.uk/search/label/rust-for-c))
+
+([Agda vs. Coq](http://www.reddit.com/r/dependent_types/comments/b0vb7/agda_vs_coq_by_wouter_swierstra_with_some_input/))
+
+([Differences between Agda and Idris](http://stackoverflow.com/questions/9472488/differences-between-agda-and-idris))
+
+*[Kernel](http://web.cs.wpi.edu/~jshutt/kernel.html)*
+
+[Programming Language Development: The Past 5 Years](https://news.ycombinator.com/item?id=3128166)
+
+*[Formal semantics](https://en.wikipedia.org/wiki/Semantics_(computer_science))*
+
+[Reflection](https://en.wikipedia.org/wiki/Reflection_(computer_programming))
+
+
+### For S3C
+
+[Genie](https://wiki.gnome.org/action/show/Projects/Genie?action=show&redirect=Genie): idea of explicit ownership transfer (could that be useful statically?) (is that present in Vala, too?)
+
+
+## Mathematics
+
+[Linear logic](https://en.wikipedia.org/wiki/Linear_logic)
+
+*[Predicate logic](https://en.wikipedia.org/wiki/Predicate_logic)*
+
+*[Categories from scratch](http://staff.science.uva.nl/~poss/categories-from-scratch.html) ([HN](https://news.ycombinator.com/item?id=7735064))*
+
+
+## Types
+
+[Dependent type](https://en.wikipedia.org/wiki/Dependent_type)
+
+### Runtime types
+
+*[Schema](https://github.com/Prismatic/schema), [blog post](http://blog.getprismatic.com/schema-for-clojurescript-data-shape-declaration-and-validation/), [HN](https://news.ycombinator.com/item?id=6334865)*
+
+
+## Theorem proving
+
+*[Expressing formal proofs in a computer language: Y Scheme](http://okmij.org/ftp/Scheme/misc.html#meta-lang) (okmij.org)*
+
+*[Software Foundations](http://www.cis.upenn.edu/~bcpierce/sf/)*
+
+*[Reflex DSL: Automating Formal Proofs for Reactive Systems](http://goto.ucsd.edu/reflex/) ([HN](https://news.ycombinator.com/item?id=7926974))*
+
+## ATS
+
+[Articles by Chris Double](http://bluishcoder.co.nz/tags/ats/)
+
+
+## Idris
+
+([2048](https://github.com/KesterTong/idris2048/blob/master/game.idr): Idris example)
+
+
+## Virtual machines
+
+[Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))(/[Factor](https://en.wikipedia.org/wiki/Factor_(programming_language))/[J](https://en.wikipedia.org/wiki/J_(programming_language))<small><sup>2</sup></small>):
+concatenative, stack based language; ancestor of stack based VMs like
+the JVM?, alternative to register based machines / variable based
+languages.
+
+> <small><sup>2</sup> [Functional Programming and the J Programming Language](http://www.cs.trinity.edu/~jhowland/math-talk/functional1/) ([HN](https://news.ycombinator.com/item?id=7746446)); unlike Forth, J is functional.</small> 
+
+*([Warren Abstract Machine](http://en.wikipedia.org/wiki/Warren_Abstract_Machine))*
+
+*[Announcing Potential: x86-64 assembler as a Haskell EDSL](https://intoverflow.wordpress.com/2010/05/21/announcing-potential-x86-64-assembler-as-a-haskell-edsl/) /
+[The Potential Programming Language](http://potential-lang.org/)* (status?)
+
+([BPF: The Forgotten Bytecode](https://news.ycombinator.com/item?id=7783278))
+
+## Compilers
+
+*[A-normal form](http://en.wikipedia.org/wiki/Administrative_normal_form)* (how is this really different from CPS and SSA (static single assignment) form?)
+
+[Introducing the WebKit FTL JIT](https://www.webkit.org/blog/3362/introducing-the-webkit-ftl-jit/) ([HN](https://news.ycombinator.com/item?id=7740925))
+
+
+## Macros
+
+We're planning to implement non-hygienic macros, so these aren't
+really relevant, but anyway..:
+
+([Understanding syntactic closures and environments during macro expansion.](http://www.reddit.com/r/scheme/comments/24rwyp/understanding_syntactic_closures_and_environments/))
+
+(Ask Christian for more.)
+
+
+## Continuations
+
+[guile and delimited continuations](http://wingolog.org/archives/2010/02/26/guile-and-delimited-continuations)
+
+
+## Other lisp-implementation-for-learning projects
+
+Note that many of these are much more simplified (relying heavily on
+features of the host language, or not implementing features that are
+essential to write some classes of functional programs, not
+implementing error handling, no security ambitions).
+
+[Learn C and build your own
+Lisp](http://www.buildyourownlisp.com/chapter1_introduction)
+([HN](https://news.ycombinator.com/item?id=7530427)) (no GC, some odd
+language design decisions; more complete alternatives mentioned in the
+HN discussion)
+
+[How to Write a Lisp Interpreter in Python (norvig.com)](https://news.ycombinator.com/item?id=7825054) (HN), mentions [Project 4: A Scheme Interpreter](http://www-inst.eecs.berkeley.edu/~cs61a/sp14/proj/scheme/scheme.html)
+
+*[zozotez](https://code.google.com/p/zozotez/), a tail call optimizing
+ LISP interpreter that runs on BrainFuck, bootstrapped with EBF
+ (extended BrainFuck)*
+
+*[Scheme from Scratch](http://michaux.ca/articles/scheme-from-scratch-introduction)*;
+*[Royal Scheme](http://peter.michaux.ca/articles/scheme-from-scratch-royal-scheme-planning)*
+
+## Other Scheme implementations
+
+*[Heist](https://github.com/jcoglan/heist) (in Ruby)*
+
+*[klisp](http://klisp.org/)*
+
+[Chibi-Scheme](http://synthcode.com/wiki/chibi-scheme) (with a VM in C)
+
+[femtolisp](https://github.com/JeffBezanson/femtolisp) (with a VM in C)
+
+[Fargo](http://fargo.jcoglan.com/) (in JavaScript; "Instead of call/cc, Fargo supports Ruby-style fibers for pausing and resuming async work.")
+
+[Outlet](https://github.com/jlongster/outlet)
+
+*[Husk Scheme](http://justinethier.github.io/husk-scheme/) (in Haskell)*
+
+(*[Egison](https://github.com/egison/egison)* (derivative of Husk))
+
+The more well-known (and bigger) implementations: Racket,
+Chicken, Larceny, Gambit, Scheme-48/SCSH, MIT-Scheme, Guile, SCM,
+Gauche, Ikarus, Stalin, Kawa, SISC, Bigloo, Chez Scheme.
+
+There's also *elk*, *oaklisp*, *scheme2c*, *tinyscheme* in Debian.
+
+Between death and revival: [Rscheme](https://github.com/dkolbly/rscheme),
+[T](http://mumble.net/~jar/tproject/).
+
+[Category:Scheme_implementations](https://en.wikipedia.org/wiki/Category:Scheme_implementations) (Wikipedia)
