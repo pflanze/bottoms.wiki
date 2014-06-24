@@ -167,6 +167,9 @@ languages.
 
 > <small><sup>2</sup> [Functional Programming and the J Programming Language](http://www.cs.trinity.edu/~jhowland/math-talk/functional1/) ([HN](https://news.ycombinator.com/item?id=7746446)); unlike Forth, J is functional.</small> 
 
+Not virtual, but real [stack based](https://en.wikipedia.org/wiki/Stack_machine) CPU: [ZPU architecture document](http://repo.or.cz/w/zpu.git?a=blob_plain;f=zpu/docs/zpu_arch.html;hb=HEAD) ([ZPU docs](http://opensource.zylin.com/zpudocs.html))
+
+
 *([Warren Abstract Machine](http://en.wikipedia.org/wiki/Warren_Abstract_Machine))*
 
 *[Announcing Potential: x86-64 assembler as a Haskell EDSL](https://intoverflow.wordpress.com/2010/05/21/announcing-potential-x86-64-assembler-as-a-haskell-edsl/) /
