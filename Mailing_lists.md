@@ -19,7 +19,8 @@ the latter case don't quote other people unless it's obvious that they
 won't mind (or, again, you've got their permission).
 
 The lists are not forcing replies to the list (no `Reply-To` header is
-added).
+added). They are also not adding the list name to the subject (saving
+space; I'm assuming that you filter list mails to a separate mailbox).
 
 ## Subscription
 
