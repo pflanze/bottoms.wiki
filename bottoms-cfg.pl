@@ -91,6 +91,7 @@ Questions
 Reading
 Name
 Licensing
+Style
 Mailing_lists
 IRC
 Meet-ups
