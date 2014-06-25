@@ -239,6 +239,8 @@ HN discussion)
 
 (*[Egison](https://github.com/egison/egison)* (derivative of Husk))
 
+[Picobit](https://github.com/stamourv/picobit) (with a VM in C, and a custom C compiler)
+
 The more well-known (and bigger) implementations: Racket,
 Chicken, Larceny, Gambit, Scheme-48/SCSH, MIT-Scheme, Guile, SCM,
 Gauche, Ikarus, Stalin, Kawa, SISC, Bigloo, Chez Scheme.
