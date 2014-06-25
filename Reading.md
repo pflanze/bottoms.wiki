@@ -184,6 +184,12 @@ Not virtual, but real [stack based](https://en.wikipedia.org/wiki/Stack_machine)
 [Introducing the WebKit FTL JIT](https://www.webkit.org/blog/3362/introducing-the-webkit-ftl-jit/) ([HN](https://news.ycombinator.com/item?id=7740925))
 
 
+### Partial evaluation
+
+[The Three Projections of Doctor Futamura](http://blog.sigfpe.com/2009/05/three-projections-of-doctor-futamura.html) (Mike)
+
+*[Partial Evaluation Tutorial](http://www.cs.utexas.edu/~wcook/tutorial/); [Racket code](https://github.com/stamourv/partial-evaluation-tutorial)*
+
 ## Macros
 
 We're planning to implement non-hygienic macros, so these aren't
