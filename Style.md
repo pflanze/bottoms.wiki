@@ -1,4 +1,4 @@
-Coding style isn't important for a project that's purely for learning, but we might actually be using the result. Thus here are a few suggested guidelines; they are currently simply Christian's, if you don't agree with them, say so. These aren't meant to enable policing activity, but thought of as good practices that make the result easier to read and work with.
+Coding style isn't important for a project that's purely for learning, but we might actually be using the result. Thus here are a few suggested guidelines; they are currently simply Christian's, if you don't agree with them, say so. These aren't meant to enable policing activity, but are thought of as good practices that make the result easier to read and work with.
 
 - keep line length below about 72 columns; this isn't just an archaic leftover from small monitors, but because it allows for multiple windows to be viewed side by side, and because it's easier to read text with shorter lines. If your indentation grows that deep, it's time to break up the current function anyway.
 
