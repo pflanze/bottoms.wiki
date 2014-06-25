@@ -14,7 +14,8 @@ feature that Github doesn't know about.
 Here's the space to write down what we want to achieve, and perhaps,
 later on, help us keep track of decisions and progress.
 
-Please edit pages, or create new ones, if you've got something to add
+Please edit pages, or create new ones (use the default markdown format), 
+if you've got something to add
 or change.  If you're not sure what to write, use the
 [[Mailing_lists]] or [[IRC]] or bring it up at our [[Meet-ups]]. If
 you want to ask or discuss something within the wiki about a
