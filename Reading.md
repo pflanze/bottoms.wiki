@@ -49,6 +49,8 @@ users pay if the compiler developers don't invest the time to
 (*[A (brief) retrospective on transactional memory](http://joeduffyblog.com/2010/01/03/a-brief-retrospective-on-transactional-memory/)*: good or bad article?
 [STM.NET versus Clojure STM](http://stackoverflow.com/questions/17280349/stm-net-versus-clojure-stm) (stackoverflow). [STM.NET Released!](http://blogs.msdn.com/b/stmteam/archive/2009/07/28/stm-net-released.aspx))
 
+*([Occam](https://en.wikipedia.org/wiki/Occam_programming_language) / [Occam-pi](https://en.wikipedia.org/wiki/Occam-pi); 
+[Matt Jadud's research](http://www.jadud.com/research.html) ([1](http://transterpreter.org/), [2](http://concurrency.cc/)))*
 
 ## Input/output, sequencing
 
