@@ -169,7 +169,9 @@ languages.
 
 > <small><sup>2</sup> [Functional Programming and the J Programming Language](http://www.cs.trinity.edu/~jhowland/math-talk/functional1/) ([HN](https://news.ycombinator.com/item?id=7746446)); unlike Forth, J is functional.</small> 
 
-Not virtual, but real [stack based](https://en.wikipedia.org/wiki/Stack_machine) CPU: [ZPU architecture document](http://repo.or.cz/w/zpu.git?a=blob_plain;f=zpu/docs/zpu_arch.html;hb=HEAD) ([ZPU docs](http://opensource.zylin.com/zpudocs.html))
+> Not virtual, but real [stack based](https://en.wikipedia.org/wiki/Stack_machine) CPU: [ZPU architecture document](http://repo.or.cz/w/zpu.git?a=blob_plain;f=zpu/docs/zpu_arch.html;hb=HEAD) ([ZPU docs](http://opensource.zylin.com/zpudocs.html))
+
+> *Scorth, a Scheme (also by Matt Jadud) that compiled to Forth on the LEGO Mindstorm: [paper](http://www.jadud.com/dl/pdf/2003-PPIG-lllr.pdf), [traces of a talk](http://schematics.sourceforge.net/scheme-uk/past.html), sources?*
 
 
 *([Warren Abstract Machine](http://en.wikipedia.org/wiki/Warren_Abstract_Machine))*
