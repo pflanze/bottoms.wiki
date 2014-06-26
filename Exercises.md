@@ -35,7 +35,10 @@ See [[Format]] about what these are meant for.
     to operate on and generates a new list with the value that the
     subprogram gives for each item in the original list.
 
-  - Extend it with a way for users to define words.
+  - Extend it with a way for users to define words from within the
+    defined language. What's the minimal syntactical language
+    extension (as opposed to just adding new word definitions)
+    necessary to achieve it?
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
