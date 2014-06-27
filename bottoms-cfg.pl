@@ -24,8 +24,6 @@
 #
 # 4. run converter:
 #  $ mkdir -p ~/tmp/bottoms.wiki.out/
-#  $ cp html/out/my.css ~/tmp/bottoms.wiki.out/
-#
 #  $ cd ml2json
 # -check that bottoms-cfg.pl and logo.pl do not contain evil code!- then:
 #  $ html/gen ../bottoms.wiki/bottoms-cfg.pl ../bottoms.wiki/ ~/tmp/bottoms.wiki.out/
