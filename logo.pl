@@ -6,8 +6,8 @@ my $homeurl= "http://bottoms.christianjaeger.ch";
 
 +{
   homeurl=> $homeurl,
-  logo=> A({href=> "$homeurl", class=> "header"},
-	   DIV ({class=> "header"},
+  logo=> DIV ({class=> "header"},
+	      A({href=> "$homeurl", class=> "header"},
 		SPAN({class=> "logo1"}, "Bottoms"),
 		SPAN({class=> "logo2"}, " Scheme implementation project"))),
  }
