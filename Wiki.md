@@ -1,7 +1,11 @@
+To edit the wiki through the [Github wiki web
+interface](https://github.com/pflanze/bottoms/wiki), which is used by
+the 'edit' and 'history' links at the top right, you need to be logged
+into a Github account. `http://bottoms.christianjaeger.ch/` is
+synchronized to the contents at Github every 10 minutes, or when you
+push the 'sync' button.
 
-You can work on the wiki either by using the [Github wiki web
-interface](https://github.com/pflanze/bottoms/wiki), or by cloning its
-Git repository:
+Alternatively, you can work on the wiki by cloning its Git repository:
 
     git clone https://github.com/pflanze/bottoms.wiki.git
 
