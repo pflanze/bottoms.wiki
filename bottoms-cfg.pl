@@ -55,8 +55,21 @@ sub require_relative {
 	require $rpath;
     }
 }
+sub path_append2 ($$) {
+    my ($a,$b)=@_;
+    length $a or die;
+    $a . ($a=~ m|/$| ? "" :
+	  $b=~ m|^/| ? "" : "/") . $b
+}
+
 
 my $cfg= require_relative "logo.pl";
+
+fun stripmd ($path0) {
+    $path0=~ s|\.md$|| or die;
+    $path0=~ m|^[\w/-]+\z| or die "contains stuff possibly messing up URLs: '$path0'";
+    $path0
+}
 
 +{
   downcaps=> 0,
@@ -68,7 +81,36 @@ my $cfg= require_relative "logo.pl";
   title=> fun ($filetitle) {
       ($filetitle, " - Bottoms")
   },
-  head=> $$cfg{logo},
+  head=> fun ($path0) {
+      # HTML before navigation
+      $$cfg{logo}
+  },
+  belownav=>
+  `hostname`=~ /^servi/ ?
+  fun ($path0) {
+      # HTML between navigation and page content
+      my $loc= path_append2($$cfg{homeurl}, xsuffix_md2html ($path0,0)); # XXX safe?
+      my $base= "https://github.com/pflanze/bottoms/wiki/".stripmd($path0);
+      FORM ({action=> "http://bottoms.christianjaeger.ch/cgi-bin/wiki-sync",
+	     method=> "POST",
+	     align=> "right",
+	     class=> "belownav"
+	    },
+	    INPUT ({type=> "hidden", name=> "key", value=> "tpch24x4qsfhecs24a2"}),
+	    INPUT ({type=> "hidden", name=> "target", value=> $loc}),
+	    A({href=> "$base/_history"},
+	      "history"),
+	    " | ",
+	    A({href=> "$base/_edit"},
+	      "edit"),
+	    " | ",
+	    BUTTON ({type=> "submit", name=> "do", value=> "do", class=> "belownav"},
+		    "sync"))
+  } :
+  # don't add history/edit/sync on local previews
+  fun ($path0) {
+      undef
+  },
   sortorder=>
   [qw(
 Home
