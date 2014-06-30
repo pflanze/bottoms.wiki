@@ -63,6 +63,7 @@ users pay if the compiler developers don't invest the time to
 (*[Communicating sequential processes](https://en.wikipedia.org/wiki/Communicating_Sequential_Processes)*; 
 [HN search](https://hn.algolia.com/?q=Communicating+Sequential+Processes#!/story/forever/0/Communicating%20Sequential%20Processes))
 
+(*[The Transactional Memory / Garbage Collection Analogy](https://news.ycombinator.com/item?id=7962946)*)
 
 ## C
 
