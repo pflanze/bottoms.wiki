@@ -8,7 +8,8 @@ although the primary aim is to learn how to do this. Scheme is a good
 choice because although in some ways it's a simple language to
 implement, in other ways it's also an interesting (demanding) one, and
 it's a general and clean language usable for real work if one wishes
-to use the result.
+to use the result. Also, it will be a good basis on which to later
+implement type systems, should we wish to do a followup project.
 
 I'm hoping to satisfy participants with a somewhat wide experience
 spectrum. I'm not looking for contributors for this project because
