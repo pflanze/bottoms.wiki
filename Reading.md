@@ -252,6 +252,8 @@ HN discussion)
 
 [Picobit](https://github.com/stamourv/picobit) (with a VM in C, and a custom C compiler)
 
+[Bones](http://www.call-with-current-continuation.org/bones/) (minimalistic, batch compiler to x86_64 asm)
+
 The more well-known (and bigger) implementations: Racket,
 Chicken, Larceny, Gambit, Scheme-48/SCSH, MIT-Scheme, Guile, SCM,
 Gauche, Ikarus, Stalin, Kawa, SISC, Bigloo, Chez Scheme.
