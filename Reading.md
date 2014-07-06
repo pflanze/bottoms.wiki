@@ -144,7 +144,7 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 ### Runtime types
 
-*[Schema](https://github.com/Prismatic/schema), [blog post](http://blog.getprismatic.com/schema-for-clojurescript-data-shape-declaration-and-validation/), [HN](https://news.ycombinator.com/item?id=6334865)*
+*[Schema](https://github.com/Prismatic/schema) ([blog post](http://blog.getprismatic.com/schema-for-clojurescript-data-shape-declaration-and-validation/), [HN](https://news.ycombinator.com/item?id=6334865))*
 
 
 ## Theorem proving
