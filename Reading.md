@@ -113,6 +113,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 ([Differences between Agda and Idris](http://stackoverflow.com/questions/9472488/differences-between-agda-and-idris))
 
+[Arc](https://en.wikipedia.org/wiki/Arc_(programming_language))
+
 *[Kernel](http://web.cs.wpi.edu/~jshutt/kernel.html)*
 
 [Programming Language Development: The Past 5 Years](https://news.ycombinator.com/item?id=3128166)
