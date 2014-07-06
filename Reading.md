@@ -29,6 +29,8 @@ name behind it in parens so that others could chat to you about it?
 
 (*[Articles Every Programmer Should Read](http://javarevisited.blogspot.co.uk/2014/05/10-articles-every-programmer-must-read.html) ([HN](https://news.ycombinator.com/item?id=7743952))*)
 
+*[Land of Lisp](http://landoflisp.com/)* ([HN](https://news.ycombinator.com/item?id=1836935))
+
 
 ## Testing
 
