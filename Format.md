@@ -17,7 +17,7 @@ I'm thinking that this will get it done faster, but because I'm hoping
 to learn from you just as I'm hoping that you'll learn something. And
 enjoy ourselves while doing it. I'm limited in the amount of help I
 can provide by the time and attention I can invest before it
-interferes with the rest of the group. I'm asking for everybody to be
+interferes with working with the rest of the group. I'm asking for everybody to be
 courteous and helping out where they see fit and communicating in a
 way that all involved can understand.
 
