@@ -32,7 +32,7 @@ You should not mistake this for a **course** because:
   have to reconsider the situation if things aren't working and do
   changes (including possibly shrinking the group).
 
-- This is more learning by doing than being teached, even though I'll
+- This will be more learning by doing than being teached, even though I'll
   be able to guide most of the time.  Unlike solving exercises, we'll
   try to do real work towards the product goal as much as we can,
   hence we'll want to parallelize the development, thus usually only
