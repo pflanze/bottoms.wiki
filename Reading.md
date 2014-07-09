@@ -214,6 +214,16 @@ really relevant, but anyway..:
 [guile and delimited continuations](http://wingolog.org/archives/2010/02/26/guile-and-delimited-continuations)
 
 
+## Parsing
+
+S-expressions are so easy to parse that there is probably no need for
+study of parsing literature. But maybe that's not completely right?
+(Does anyone have some good pointers?)
+
+[Top-down](https://en.wikipedia.org/wiki/Top-down_parsing), 
+[Bottom-up](https://en.wikipedia.org/wiki/Bottom-up_parsing),
+[Shift-reduce](https://en.wikipedia.org/wiki/Shift-reduce_parser) parsing
+
 ## Other lisp-implementation-for-learning projects
 
 Note that many of these are much more simplified (relying heavily on
