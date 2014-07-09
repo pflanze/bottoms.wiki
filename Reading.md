@@ -54,6 +54,8 @@ users pay if the compiler developers don't invest the time to
 *([Occam](https://en.wikipedia.org/wiki/Occam_programming_language) / [Occam-pi](https://en.wikipedia.org/wiki/Occam-pi); 
 [Matt Jadud's research](http://www.jadud.com/research.html) ([1](http://transterpreter.org/), [2](http://concurrency.cc/)))*
 
+["Currently trying to extend blame semantics to concurrent systems"](http://www.rntz.net/resume.html)
+
 ## Input/output, sequencing
 
 *[Programming with Managed Time](http://research.microsoft.com/pubs/211297/managedtime.pdf) ([HN](https://news.ycombinator.com/item?id=7702796), [LtU](http://lambda-the-ultimate.org/node/4910))* 
