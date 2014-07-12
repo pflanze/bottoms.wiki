@@ -273,7 +273,7 @@ The more well-known (and bigger) implementations: Racket,
 Chicken, Larceny, Gambit, Scheme-48/SCSH, MIT-Scheme, Guile, SCM,
 Gauche, Ikarus, Stalin, Kawa, SISC, Bigloo, Chez Scheme.
 
-There's also *elk*, *oaklisp*, *scheme2c*, *tinyscheme* in Debian.
+There are also *elk*, *oaklisp*, *scheme2c*, *tinyscheme* in Debian.
 
 Between death and revival: [Rscheme](https://github.com/dkolbly/rscheme),
 [T](http://mumble.net/~jar/tproject/).
