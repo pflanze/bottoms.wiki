@@ -31,6 +31,6 @@ whether that would be useful enough to warrant the time investment.)
 [CJ]: http://christianjaeger.ch/contact.html
 
 
-* [original Markdown docs](http://daringfireball.net/projects/markdown/)
+* [original Markdown docs](http://daringfireball.net/projects/markdown/syntax)
 * ([Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet))
 * [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
