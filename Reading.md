@@ -69,7 +69,8 @@ users pay if the compiler developers don't invest the time to
 
 ## C
 
-[How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1)
+[How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1) 
+/ ([IOC](http://embed.cs.utah.edu/ioc/), [Clang manual](http://clang.llvm.org/docs/UsersManual.html): `-fsanitize=signed-integer-overflow`, `-fsanitize=unsigned-integer-overflow`, also see `-ftrapv`; LLVM has [Arithmetic with Overflow Intrinsics](http://llvm.org/docs/LangRef.html#arithmetic-with-overflow-intrinsics))
 
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
