@@ -54,6 +54,11 @@ users pay if the compiler developers don't invest the time to
 
 ["Currently trying to extend blame semantics to concurrent systems"](http://www.rntz.net/resume.html)
 
+
+## Distribution
+
+*[Kali Scheme](http://community.schemewiki.org/kali-scheme/)*
+
 ## Input/output, sequencing
 
 *[Programming with Managed Time](http://research.microsoft.com/pubs/211297/managedtime.pdf) ([HN](https://news.ycombinator.com/item?id=7702796), [LtU](http://lambda-the-ultimate.org/node/4910))* 
