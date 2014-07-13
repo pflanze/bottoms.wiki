@@ -163,6 +163,12 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 *[Reflex DSL: Automating Formal Proofs for Reactive Systems](http://goto.ucsd.edu/reflex/) ([HN](https://news.ycombinator.com/item?id=7926974))*
 
+
+## Denotational semantics
+
+[An Executable Implementation of the Denotational Semantics for Scheme](http://www.appsolutions.com/SchemeDS/)
+
+
 ## ATS
 
 [Articles by Chris Double](http://bluishcoder.co.nz/tags/ats/)
