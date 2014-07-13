@@ -124,6 +124,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [Reflection](https://en.wikipedia.org/wiki/Reflection_(computer_programming))
 
+[interactive scientific computing #2 of 2, goldilocks languages](http://graydon2.dreamwidth.org/189377.html) (historical overview with some interesting pointers)
+
 
 ### For S3C
 
