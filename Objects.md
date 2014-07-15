@@ -65,3 +65,7 @@ from SICP).
   ([1](http://jlongster.com/2011/12/16/sicp-26-church-notation.html),
   [2](http://en.wikipedia.org/wiki/Set-theoretic_definition_of_natural_numbers))
 
+
+## Reading
+
+- [Even faster integer multiplication](https://news.ycombinator.com/item?id=8035316) (HN)
