@@ -63,9 +63,16 @@ from SICP).
 - Compare the integer implementation with [Church
   numerals](http://mitpress.mit.edu/sicp/full-text/book/book-Z-H-14.html#%_thm_2.6)
   ([1](http://jlongster.com/2011/12/16/sicp-26-church-notation.html),
-  [2](http://en.wikipedia.org/wiki/Set-theoretic_definition_of_natural_numbers))
+  [2](http://en.wikipedia.org/wiki/Set-theoretic_definition_of_natural_numbers)).
+  Implement negation, arithmetic shifting (bitwise shift), addition,
+  subtraction. Optionally implement multiplication, division,
+  potentiation. Optionally implement algorithm that turns
+  multiplication or division into bit-shifts and
+  additions/subtractions of one of the operands (useful as compiler
+  optimizer step to apply to constants).
 
 
 ## Reading
 
-- [Even faster integer multiplication](https://news.ycombinator.com/item?id=8035316) (HN)
+- ([Even faster integer multiplication](https://news.ycombinator.com/item?id=8035316) (HN))
+
