@@ -2,12 +2,12 @@ See [[Format]] about what these are meant for.
 
 ## VML
 
-- Work out suggestions for VML to translate these to:
+- Work out suggestions for VML to which to translate the following example:
 
-        > (define (f x y)
-             (/ (* 10 (- x y)) y))
-        > (define (g x y)
-             (- (f x y) (* x y)))
+        (define (f x y)
+           (/ (* 10 (- x y)) y))
+        (define (g x y)
+           (- (f x y) (* x y)))
 
 ## Interpreters
 
