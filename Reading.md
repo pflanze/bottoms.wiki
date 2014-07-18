@@ -160,7 +160,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 ## Theorem proving
 
-*[Expressing formal proofs in a computer language: Y Scheme](http://okmij.org/ftp/Scheme/misc.html#meta-lang) (okmij.org)*
+*[Expressing formal proofs in a computer language: Y Scheme](http://okmij.org/ftp/Scheme/misc.html#meta-lang) (okmij.org)* 
+(Would this be related perhaps?: *[Propositions as Types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)* ([HN](https://news.ycombinator.com/item?id=8055619)))
 
 *[Software Foundations](http://www.cis.upenn.edu/~bcpierce/sf/)*
 
