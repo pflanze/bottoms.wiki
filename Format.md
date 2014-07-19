@@ -21,7 +21,7 @@ interferes with working with the rest of the group. I'm asking for everybody to 
 courteous and helping out where they see fit and communicating in a
 way that all involved can understand.
 
-You should not mistake this for a **course** because:
+You should not mistake this for a **course** or classes because:
 
 - I'm doing this the first time, and I don't know whether it will work
   the way I expect. Perhaps there are more people interested than I
