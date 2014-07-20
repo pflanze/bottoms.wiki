@@ -213,7 +213,7 @@ languages.
 
 ## Compilation
 
-*[A-normal form](http://en.wikipedia.org/wiki/Administrative_normal_form)* (how is this really different from CPS and SSA (static single assignment) form?: see discussion on [HN](https://news.ycombinator.com/item?id=8022509), re *[Compiling with Continuations, Continued (2007) [pdf]](http://research.microsoft.com/en-us/um/people/akenn/sml/CompilingWithContinuationsContinued.pdf)*)
+*[A-normal form](http://en.wikipedia.org/wiki/Administrative_normal_form)* (how is this really different from CPS and SSA ([static single assignment](https://en.wikipedia.org/wiki/Static_single_assignment)) form?: see discussion on [HN](https://news.ycombinator.com/item?id=8022509), re *[Compiling with Continuations, Continued (2007) [pdf]](http://research.microsoft.com/en-us/um/people/akenn/sml/CompilingWithContinuationsContinued.pdf)*)
 
 [Introducing the WebKit FTL JIT](https://www.webkit.org/blog/3362/introducing-the-webkit-ftl-jit/) ([HN](https://news.ycombinator.com/item?id=7740925))
 
