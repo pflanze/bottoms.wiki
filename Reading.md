@@ -205,6 +205,12 @@ languages.
 
 ([BPF: The Forgotten Bytecode](https://news.ycombinator.com/item?id=7783278))
 
+
+## Secure operating systems
+
+[seL4](http://www.ertos.nicta.com.au/research/sel4/) ([Wikipedia](https://en.wikipedia.org/wiki/SeL4), recent paper: [Comprehensive formal verification of an OS microkernel](http://www.nicta.com.au/pub?doc=7371))
+
+
 ## Compilation
 
 *[A-normal form](http://en.wikipedia.org/wiki/Administrative_normal_form)* (how is this really different from CPS and SSA (static single assignment) form?: see discussion on [HN](https://news.ycombinator.com/item?id=8022509), re *[Compiling with Continuations, Continued (2007) [pdf]](http://research.microsoft.com/en-us/um/people/akenn/sml/CompilingWithContinuationsContinued.pdf)*)
