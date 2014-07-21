@@ -46,7 +46,7 @@ See [[Format]] about what these are meant for.
 
 ## Testing/proofs
 
-- (useful for [[S3C]]) Write a function |string.C-identifier| that
+- (Useful for [[S3C]].) Write a function `string.C-identifier` that
   maps any Scheme symbol string to a corresponding valid C identifier
   name string that doesn't clash with the string mapped from any other
   Scheme symbol. Note that Scheme symbols can actually contain any
@@ -60,7 +60,7 @@ See [[Format]] about what these are meant for.
   names', ':' for type classification, '!' for those consuming
   arguments, '@' for unsafe, '#' for fully qualifying with namespace,
   upper/lowercase characters, (also '\*', '/', '+', '-' in arithmetic
-  ops, although these will be prefixed with types like |int32:\*|
+  ops, although these will be prefixed with types like `int32:*`
   since S3C won't use C's generic arithmetic)).
 
   Note: this may need some libraries that are to be written as part of
