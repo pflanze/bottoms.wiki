@@ -251,6 +251,14 @@ study of parsing literature. But maybe that's not completely right?
 [Bottom-up](https://en.wikipedia.org/wiki/Bottom-up_parsing),
 [Shift-reduce](https://en.wikipedia.org/wiki/Shift-reduce_parser) parsing
 
+
+## Object orientation
+
+*[Flavors](https://en.wikipedia.org/wiki/Flavors_(programming_language))*
+
+*[CLOS](https://en.wikipedia.org/wiki/Common_Lisp_Object_System)*
+
+
 ## Other lisp-implementation-for-learning projects
 
 Note that many of these are much more simplified (relying heavily on
