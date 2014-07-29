@@ -281,6 +281,9 @@ HN discussion)
 *[Scheme from Scratch](http://michaux.ca/articles/scheme-from-scratch-introduction)*;
 *[Royal Scheme](http://peter.michaux.ca/articles/scheme-from-scratch-royal-scheme-planning)*
 
+(*[Lisp in QBASIC](https://news.ycombinator.com/item?id=8076970)*)
+
+
 ## Other Scheme implementations
 
 *[Heist](https://github.com/jcoglan/heist) (in Ruby)*
