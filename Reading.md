@@ -151,6 +151,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 ## Types
 
+[Algebraic Data Types](http://tech.esper.com/2014/07/30/algebraic-data-types/) ([HN](https://news.ycombinator.com/item?id=8111709))
+
 [Dependent type](https://en.wikipedia.org/wiki/Dependent_type)
 
 ### Runtime types
