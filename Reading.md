@@ -153,7 +153,10 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [Algebraic Data Types](http://tech.esper.com/2014/07/30/algebraic-data-types/) ([HN](https://news.ycombinator.com/item?id=8111709))
 
+(*[What is type safety?](http://www.pl-enthusiast.net/2014/08/05/type-safety/) ([HN](https://news.ycombinator.com/item?id=8137332))*)
+
 [Dependent type](https://en.wikipedia.org/wiki/Dependent_type)
+
 
 ### Runtime types
 
