@@ -44,6 +44,10 @@ See [[Format]] about what these are meant for.
     probably rather in Scheme) that translates a subset of Scheme to
     that language.
 
+- Implement an [SECD machine](http://en.wikipedia.org/wiki/SECD_machine)
+  in Scheme.
+
+
 ## Testing/proofs
 
 - (Useful for [[S3C]].) Write a function `string.C-identifier` that
