@@ -157,6 +157,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [Dependent type](https://en.wikipedia.org/wiki/Dependent_type)
 
+[Irken Language – A Scheme with parametric polymorphism](https://news.ycombinator.com/item?id=8137841)
+
 
 ### Runtime types
 
@@ -202,6 +204,8 @@ languages.
 > *Scorth, a Scheme (also by Matt Jadud) that compiled to Forth on the LEGO Mindstorm: [paper](http://www.jadud.com/dl/pdf/2003-PPIG-lllr.pdf), [traces of a talk](http://schematics.sourceforge.net/scheme-uk/past.html), sources?*
 
 > *([List of Forth implementations](http://wiki.forthfreak.net/index.cgi?ForthSystemsAlphabetical))*
+
+*[SECD machine](http://en.wikipedia.org/wiki/SECD_machine)*
 
 *([Warren Abstract Machine](http://en.wikipedia.org/wiki/Warren_Abstract_Machine))*
 
@@ -278,6 +282,8 @@ language design decisions; more complete alternatives mentioned in the
 HN discussion)
 
 [How to Write a Lisp Interpreter in Python (norvig.com)](https://news.ycombinator.com/item?id=7825054) (HN), mentions [Project 4: A Scheme Interpreter](http://www-inst.eecs.berkeley.edu/~cs61a/sp14/proj/scheme/scheme.html)
+
+*EarlGray's [SECD machine](https://github.com/EarlGray/SECD)*
 
 *[zozotez](https://code.google.com/p/zozotez/), a tail call optimizing
  LISP interpreter that runs on BrainFuck, bootstrapped with EBF
