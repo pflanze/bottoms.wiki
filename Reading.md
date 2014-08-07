@@ -214,6 +214,9 @@ languages.
 
 ([BPF: The Forgotten Bytecode](https://news.ycombinator.com/item?id=7783278))
 
+[Dis virtual
+machine](https://en.wikipedia.org/wiki/Dis_virtual_machine) from
+Inferno
 
 ## Secure operating systems
 
