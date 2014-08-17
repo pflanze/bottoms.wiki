@@ -75,6 +75,9 @@ users pay if the compiler developers don't invest the time to
 *[A Gentle Introduction to Monad Transformers](https://github.com/kqr/gists/blob/master/articles/gentle-introduction-monad-transformers.md) ([HN](https://news.ycombinator.com/item?id=8051183))*, 
 also see *[Extensible Effects: an alternative to Monad Transformers](http://okmij.org/ftp/Haskell/extensible/index.html)*
 
+(*[Option Monads in Rust](http://www.hoverbear.org/2014/08/12/Option-Monads-in-Rust/) ([HN](https://news.ycombinator.com/item?id=8187106))*)
+
+
 ## C
 
 [How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1) 
