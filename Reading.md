@@ -260,8 +260,8 @@ really relevant, but anyway..:
 
 ## Parsing
 
-S-expressions are so easy to parse that there is probably no need for
-study of parsing literature. But maybe that's not completely right?
+S-expressions are so easy to parse that there is probably no need to
+study parsing literature. But maybe that's not completely right?
 (Does anyone have some good pointers?)
 
 [Top-down](https://en.wikipedia.org/wiki/Top-down_parsing), 
