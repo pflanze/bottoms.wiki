@@ -338,3 +338,10 @@ Between death and revival: [Rscheme](https://github.com/dkolbly/rscheme),
 
 [List on schemewiki.org](http://community.schemewiki.org/?scheme-faq-standards#implementations)
 
+
+## Other resources
+
+[Readscheme](http://readscheme.org/)
+
+[Lambda the Ultimate](http://lambda-the-ultimate.org/)
+
