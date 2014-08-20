@@ -34,7 +34,7 @@ name behind it in parens so that others could chat to you about it?
 
 [How to Prevent the next Heartbleed](http://www.dwheeler.com/essays/heartbleed.html)
 
-[QuickCheck](https://en.wikipedia.org/wiki/QuickCheck) / ([Introduction to QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck1))
+[QuickCheck](https://en.wikipedia.org/wiki/QuickCheck) / ([Introduction to QuickCheck](http://www.haskell.org/haskellwiki/Introduction_to_QuickCheck1)) / [An introduction to QuickCheck with number theory and red-black trees](http://matt.might.net/articles/quick-quickcheck/) ([HN](https://news.ycombinator.com/item?id=8197087))
 
 ([FreeSWITCH RaspberryPi GCC Compiler
 Bug](http://quentusrex.com/freeswitch-raspberrypi-gcc-compiler-bug.html):
