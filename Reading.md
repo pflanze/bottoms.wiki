@@ -29,6 +29,8 @@ name behind it in parens so that others could chat to you about it?
 
 *[Land of Lisp](http://landoflisp.com/)* ([HN](https://news.ycombinator.com/item?id=1836935))
 
+(*[Nand2Tetris - Building a Modern Computer from First Principles](http://www.nand2tetris.org/)*)
+
 
 ## Testing
 
