@@ -1,0 +1,20 @@
+This is a collection of links that might be relevant in unforeseen
+cases.  See [[Reading]] for links that should be more directly
+interesting for the project.
+
+
+## Garbage collectors
+
+[Memory Pool System](http://www.ravenbrook.com/project/mps)
+
+[gsgc](http://piumarta.com/software/gsgc/)
+
+([Boehm GC](https://en.wikipedia.org/wiki/Boehm_garbage_collector))
+
+
+### on LLVM
+
+[Real-world garbage collection with LLVM](http://www.gamedev.net/blog/355/entry-2256288-real-world-garbage-collection-with-llvm/) ([Reddit](http://www.reddit.com/r/programming/comments/1c5jz6/realistic_garbage_collection_on_top_of_llvm_epoch/))
+
+([On LLVM’s GC Infrastructure](http://eschew.wordpress.com/2013/10/28/on-llvms-gc-infrastructure/))
+
