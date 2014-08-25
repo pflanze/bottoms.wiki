@@ -234,6 +234,8 @@ Inferno
 
 *[A-normal form](http://en.wikipedia.org/wiki/Administrative_normal_form)* (how is this really different from CPS and SSA ([static single assignment](https://en.wikipedia.org/wiki/Static_single_assignment)) form?: see discussion on [HN](https://news.ycombinator.com/item?id=8022509), re *[Compiling with Continuations, Continued (2007) [pdf]](http://research.microsoft.com/en-us/um/people/akenn/sml/CompilingWithContinuationsContinued.pdf)*)
 
+> *[a continuation-passing style intermediate language for guile](http://wingolog.org/archives/2014/01/12/a-continuation-passing-style-intermediate-language-for-guile)*
+
 [Introducing the WebKit FTL JIT](https://www.webkit.org/blog/3362/introducing-the-webkit-ftl-jit/) ([HN](https://news.ycombinator.com/item?id=7740925))
 
 (*[The Implementation of Functional Programming Languages](http://research.microsoft.com/en-us/um/people/simonpj/papers/slpj-book-1987/index.htm)*: Simon Peyton Jones on how to compile Haskell. Different: lazy, pure.)
