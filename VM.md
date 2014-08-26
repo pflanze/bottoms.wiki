@@ -74,7 +74,10 @@ GC:
    Rust objects (but allocated/deallocated through our own GC) it
    would be possible to gain safety?
 
-   (Are there any VM implementation stories?)
+   (Are there any VM implementation stories? TODO: read [JavaScript:
+   Servo’s only garbage
+   collector](https://blog.mozilla.org/research/2014/08/26/javascript-servos-only-garbage-collector/)
+   ([HN](https://news.ycombinator.com/item?id=8227974)).)
 
  - [PreScheme][]<small><sup>1</sup></small>: created some decades ago
    with the explicit aim of writing a virtual machine (for
