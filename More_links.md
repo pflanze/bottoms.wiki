@@ -18,3 +18,8 @@ interesting for the project.
 
 ([On LLVM’s GC Infrastructure](http://eschew.wordpress.com/2013/10/28/on-llvms-gc-infrastructure/))
 
+
+## Parallelism
+
+[Getting Started in *Lisp (1991)](https://news.ycombinator.com/item?id=8231985), incl. [Connection Machine Lisp](http://diyhpl.us/~bryan/papers2/paperbot/25aa007a093cd69bbf070e6db9603c3a.pdf) etc.
+
