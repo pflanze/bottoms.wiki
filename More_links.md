@@ -23,3 +23,9 @@ interesting for the project.
 
 [Getting Started in *Lisp (1991)](https://news.ycombinator.com/item?id=8231985), incl. [Connection Machine Lisp](http://diyhpl.us/~bryan/papers2/paperbot/25aa007a093cd69bbf070e6db9603c3a.pdf) etc.
 
+
+## Other
+
+[We're building the GNU system [HN]](https://news.ycombinator.com/item?id=8246029)
+
+
