@@ -28,4 +28,5 @@ interesting for the project.
 
 [We're building the GNU system [HN]](https://news.ycombinator.com/item?id=8246029)
 
+*[The Y Combinator – A Crash Course on Lambda Calculus](https://news.ycombinator.com/item?id=8297660)*
 
