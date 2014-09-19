@@ -30,3 +30,5 @@ interesting for the project.
 
 *[The Y Combinator – A Crash Course on Lambda Calculus](https://news.ycombinator.com/item?id=8297660)*
 
+[Things I learned writing a JIT in
+Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writing-a-jit-in-go) (describes the Go ABI and other internals)
