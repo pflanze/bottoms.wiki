@@ -166,6 +166,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 (*[Grow Your Own Type System](https://github.com/tomprimozic/type-systems)* (Ocaml))
 
+(*[Curry-Howard, the Ontological Ultimate](http://psnively.github.io/blog/2014/10/14/Curry-Howard-the-Ontological-Ultimate/)*, [HN](https://news.ycombinator.com/item?id=8457345))
+
 
 ### Runtime types
 
