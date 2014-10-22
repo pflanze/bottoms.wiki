@@ -227,6 +227,8 @@ languages.
 machine](https://en.wikipedia.org/wiki/Dis_virtual_machine) from
 Inferno
 
+Papers and memos on the [Interlisp-D](https://en.wikipedia.org/wiki/Interlisp) VM in the [Xerox Alto source code](http://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) archive
+
 ## Secure operating systems
 
 [seL4](http://www.ertos.nicta.com.au/research/sel4/) ([Wikipedia](https://en.wikipedia.org/wiki/SeL4), recent paper: [Comprehensive formal verification of an OS microkernel](http://www.nicta.com.au/pub?doc=7371))
