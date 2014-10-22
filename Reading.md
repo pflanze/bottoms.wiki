@@ -1,6 +1,6 @@
 # Possibly interesting reading
 
-This is not a required reading list, just a list of possibly fitting
+This is a list of possibly fitting
 material. Not everything is interesting for the same stages in the
 project (in fact the typing, math and proofs topics are probably just
 for what might come *after* the current curriculum). We definitely
