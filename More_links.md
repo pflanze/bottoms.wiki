@@ -24,6 +24,17 @@ interesting for the project.
 [Getting Started in *Lisp (1991)](https://news.ycombinator.com/item?id=8231985), incl. [Connection Machine Lisp](http://diyhpl.us/~bryan/papers2/paperbot/25aa007a093cd69bbf070e6db9603c3a.pdf) etc.
 
 
+## Small Lisps
+
+### to JavaScript
+
+[Wisp](https://github.com/Gozala/wisp)
+
+[Jisp](http://jisp.io/) ([HN](https://news.ycombinator.com/item?id=8532683))
+
+[ki](http://ki-lang.org/) on top of [sweet.js](http://sweetjs.org/)
+
+
 ## Other
 
 [We're building the GNU system [HN]](https://news.ycombinator.com/item?id=8246029)
