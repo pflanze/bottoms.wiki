@@ -65,7 +65,8 @@ users pay if the compiler developers don't invest the time to
 
 *[Programming with Managed Time](http://research.microsoft.com/pubs/211297/managedtime.pdf) ([HN](https://news.ycombinator.com/item?id=7702796), [LtU](http://lambda-the-ultimate.org/node/4910))*; *[Programming with Managed Time (essay + videos)](http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx?2) ([HN](https://news.ycombinator.com/item?id=8223955))*
 
-([Functional reactive programming](https://en.wikipedia.org/wiki/Functional_reactive_programming))
+([Functional reactive programming](https://en.wikipedia.org/wiki/Functional_reactive_programming),
+*[The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) ([HN](https://news.ycombinator.com/item?id=7964873), [HN](https://news.ycombinator.com/item?id=8543634))*)
 
 [Actor model](https://en.wikipedia.org/wiki/Actor_model)
 
