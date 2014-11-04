@@ -35,6 +35,15 @@ interesting for the project.
 [ki](http://ki-lang.org/) on top of [sweet.js](http://sweetjs.org/)
 
 
+## VMs
+
+### Instruction sets
+
+[A No-Frills Introduction to Lua 5.1 VM Instructions](http://luaforge.net/docman/83/98/ANoFrillsIntroToLua51VMInstructions.pdf)
+
+[Understanding Python Bytecode](https://news.ycombinator.com/item?id=8555503)
+
+
 ## Other
 
 [We're building the GNU system [HN]](https://news.ycombinator.com/item?id=8246029)
