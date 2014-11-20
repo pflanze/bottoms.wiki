@@ -252,6 +252,9 @@ Papers and memos on the [Interlisp-D](https://en.wikipedia.org/wiki/Interlisp) V
 
 *[Partial Evaluation Tutorial](http://www.cs.utexas.edu/~wcook/tutorial/); [Racket code](https://github.com/stamourv/partial-evaluation-tutorial)*
 
+([Partial Evaluation and Immutable Servers](http://blog.regehr.org/archives/1197) [HN](https://news.ycombinator.com/item?id=8628690))
+
+
 ## Macros
 
 We're planning to implement non-hygienic macros, so these aren't
