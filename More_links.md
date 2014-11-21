@@ -44,6 +44,11 @@ interesting for the project.
 [Understanding Python Bytecode](https://news.ycombinator.com/item?id=8555503)
 
 
+## Transducers
+
+*[Rich Hickey – Inside Transducers [video] (HN)](https://news.ycombinator.com/item?id=8639561)*
+
+
 ## Other
 
 [We're building the GNU system [HN]](https://news.ycombinator.com/item?id=8246029)
