@@ -52,3 +52,6 @@ interesting for the project.
 
 [Things I learned writing a JIT in
 Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writing-a-jit-in-go) (describes the Go ABI and other internals)
+
+([Hylas / Corvus](https://github.com/eudoxia0/corvus), a statically-typed, low-level dialect of Lisp that targets LLVM.)
+
