@@ -60,3 +60,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 ([Hylas / Corvus](https://github.com/eudoxia0/corvus), a statically-typed, low-level dialect of Lisp that targets LLVM.)
 
+
+## Scheme / Racket
+
+([Fluxus: a Scheme engine for (3D) livecoding](https://news.ycombinator.com/item?id=8513532) (HN))
