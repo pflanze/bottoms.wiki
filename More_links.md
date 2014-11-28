@@ -67,3 +67,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 ## Scheme / Racket
 
 ([Fluxus: a Scheme engine for (3D) livecoding](https://news.ycombinator.com/item?id=8513532) (HN))
+
+
+## Non-mainstream non-Lisp languages
+
+*[omega](https://code.google.com/p/omega/)*
+
