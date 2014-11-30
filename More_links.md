@@ -43,6 +43,9 @@ interesting for the project.
 
 [Understanding Python Bytecode](https://news.ycombinator.com/item?id=8555503)
 
+### odd VMs
+
+*[Z-machine](https://en.wikipedia.org/wiki/Z-machine), [First Infocom Z-machine implemented in hardware (github.com)](https://news.ycombinator.com/item?id=8677696) (HN)* (in Verilog/FPGA)
 
 ## Transducers
 
