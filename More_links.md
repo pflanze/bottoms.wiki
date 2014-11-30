@@ -78,3 +78,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[Functional Programming Patterns](http://www.slideshare.net/ScottWlaschin/fp-patterns-buildstufflt) (slides) ([HN](https://news.ycombinator.com/item?id=8676373))*
 
+
+## Object oriented programming
+
+*[Dr. Alan Kay on the Meaning of “Object-Oriented Programming”](http://userpage.fu-berlin.de/~ram/pub/pub_jf47ht81Ht/doc_kay_oop_en) ([HN](https://news.ycombinator.com/item?id=8677350))*
+
