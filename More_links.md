@@ -73,3 +73,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[omega](https://code.google.com/p/omega/)*
 
+
+## Functional programming
+
+*[Functional Programming Patterns](http://www.slideshare.net/ScottWlaschin/fp-patterns-buildstufflt) (slides) ([HN](https://news.ycombinator.com/item?id=8676373))*
+
