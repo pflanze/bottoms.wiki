@@ -171,6 +171,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 (*[Curry-Howard, the Ontological Ultimate](http://psnively.github.io/blog/2014/10/14/Curry-Howard-the-Ontological-Ultimate/)*, [HN](https://news.ycombinator.com/item?id=8457345))
 
+(*[Type systems and logic](https://codewords.hackerschool.com/issues/one/type-systems-and-logic) (hackerschool) ([HN](https://news.ycombinator.com/item?id=8716539))*)
+
 
 ### Runtime types
 
