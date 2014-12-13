@@ -16,14 +16,16 @@ See [[Format]] about what these are meant for.
   subset of [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck) with
   a slightly different syntax).
 
-  You could deviate from the notation of P′′ by writing `r*` instead
-  of `r'`.
+  No need to write a string parser (unless you like the challenge),
+  just use S-expressions to represent the P′′ (or Brainfuck) programs,
+  choosing to make them look similar enough. E.g. you could use the
+  symbol `r*` instead of `r'`.
 
 - Write a program (in Scheme) that interprets expressions in [Reverse
   Polish
-  notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation). Rely
-  on Scheme's parser (`read`, or the repl or file loader) to read
-  expressions.
+  notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation). As
+  with the exercise above, rely on Scheme's parser (`read`, or the
+  repl or file loader) to read expressions.
 
   - Make it evaluate simple expressions like `5 1 2 + 4 * + 3 -`.
 
