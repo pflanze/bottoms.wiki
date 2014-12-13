@@ -66,9 +66,16 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 ([Graph of SICP chapters](https://news.ycombinator.com/item?id=8676392))
 
 
-## Assemblers in Lisp
+## Assemblers
+
+### in Lisp
 
 [COMFY-6502](http://josephoswald.nfshost.com/comfy/summary.html), [Sassy](http://wiki.call-cc.org/eggref/4/sassy) (from [HN](https://news.ycombinator.com/item?id=8666976))
+
+### other
+
+*[An ASM Monad](http://wall.org/~lewis/2013/10/15/asm-monad.html) ([HN](https://news.ycombinator.com/item?id=8735210))*
+
 
 ## Scheme / Racket
 
