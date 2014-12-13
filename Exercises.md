@@ -1,4 +1,8 @@
-See [[Format]] about what these are meant for.
+See [[Format]] about what these are meant for. Christian hasn't solved
+all of these exercises himself (yet); that should be consistent with
+the aim for them to get you thinking and for discussion: we might
+tackle one or the other together. If he asks participants to solve a
+particular exercise alone, he will first do so himself.
 
 ## VML
 
