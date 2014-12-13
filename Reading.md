@@ -17,6 +17,8 @@ name behind it in parens so that others could chat to you about it?
   still think they might be interesting) in *italics*.
   Christian.
 
+(There's also the [[More_links]] page with less relevant links.)
+
 ## Various
 
 *[To Dissect a Mockingbird: A Graphical Notation for the Lambda Calculus with Animated Reduction](https://news.ycombinator.com/item?id=7684210)*
