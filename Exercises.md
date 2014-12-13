@@ -31,7 +31,11 @@ See [[Format]] about what these are meant for.
 
   - Implement the `dup` word, which creates a duplicate of the last
     value on the argument stack: evaluation of the program `1 2 dup`
-    should give a stack ending in `1 2 2`.
+    should give a stack ending in `1 2 2`. (Here, the convention of
+    printing the element that was put onto the stack last also as the
+    last item on the line is used. You don't need to follow this
+    convention when pretty-printing the stack from your language
+    implementation.)
 
   - Extend it with a `map` word, which takes a subprogram and a list
     to operate on and generates a new list with the value that the
