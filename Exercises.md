@@ -48,7 +48,8 @@ See [[Format]] about what these are meant for.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
-    that language.
+    that language. Or, if you prefer, one that translates programs in
+    that language to Scheme.
 
 - Implement an [SECD machine](http://en.wikipedia.org/wiki/SECD_machine)
   in Scheme.
