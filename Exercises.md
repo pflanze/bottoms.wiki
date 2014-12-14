@@ -53,7 +53,9 @@ particular exercise alone, he will first do so himself.
   - Extend it with a way for users to define words from within the
     defined language. What's the minimal syntactical language
     extension (as opposed to just adding new word definitions)
-    necessary to achieve it? Implement `square` using the implemented
+    necessary to achieve it? (If you think its use is too cumbersome,
+    feel free to also add an alternative form to define words
+    (syntactic sugar).)  Implement `square` using the implemented
     language.
 
   - Implement linked lists. This will require `cons`, `car`, `cdr`,
