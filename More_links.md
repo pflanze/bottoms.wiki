@@ -96,3 +96,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[Dr. Alan Kay on the Meaning of “Object-Oriented Programming”](http://userpage.fu-berlin.de/~ram/pub/pub_jf47ht81Ht/doc_kay_oop_en) ([HN](https://news.ycombinator.com/item?id=8677350))*
 
+
+## More on continuations
+
+(*[Asynchronous Programming, Monads and Continuations in C#, F# and Scala](http://lambda-the-ultimate.org/node/4117)*)
+
