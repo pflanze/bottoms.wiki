@@ -31,9 +31,9 @@ particular exercise alone, he will first do so himself.
   This expression language understands constants (numbers) and "words"
   (operators), as well as "programs" (unevaluated expressions, as
   [first class](https://en.wikipedia.org/wiki/First-class_object)
-  values). It also has an implicit value stack to put results to and
-  take arguments from. In its basic form it doesn't have variables,
-  the only names are predefined words.
+  values). It also has a value stack to put results to and take
+  arguments from. In its basic form it doesn't have variables, the
+  only names are predefined words.
 
   As with the exercise above, rely on Scheme's parser (`read`, or the
   repl or file loader) to read expressions.
