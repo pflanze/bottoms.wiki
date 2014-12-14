@@ -63,7 +63,12 @@ particular exercise alone, he will first do so himself.
     the language for the latter two). Implement an `if` primitive,
     taking a boolean, and "yes" and "no" programs from the stack.
 
-  - Implement `map` from within the implemented language.
+  - Implement `map` from within the implemented language. You will
+    need more stack access/manipulation operations (like `swap` for
+    swapping the last two items, `drop` to drop the last value, `dup1`
+    or `over` for duplicating the value behind the last, `dupn` for
+    duplicating the nth to last value, perhaps others), as well as
+    `eval` to trigger evaluation of a program.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
