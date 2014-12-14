@@ -59,9 +59,9 @@ particular exercise alone, he will first do so himself.
     language.
 
   - Implement linked lists. This will require `cons`, `car`, `cdr`,
-    and `pair?` as primitives (the latter adding a boolean data type
-    to the language). Implement an `if` primitive, taking a boolean,
-    and "yes" and "no" programs from the stack.
+    `pair?` and `null?` as primitives (adding a boolean data type to
+    the language for the latter two). Implement an `if` primitive,
+    taking a boolean, and "yes" and "no" programs from the stack.
 
   - Implement `map` from within the implemented language.
 
