@@ -64,12 +64,13 @@ particular exercise alone, he will first do so himself.
     taking a boolean, and "yes" and "no" programs from the stack.
 
   - Implement `map` from within the implemented language. You will
-    need more stack access/manipulation operations (like `swap` for
-    swapping the last two items, `drop` to drop the last value, `dup1`
-    or `over` for duplicating the value behind the last, `dupn` for
-    duplicating the nth to last value, perhaps others), as well as
-    `eval` to trigger evaluation of a program. Also note that the code
-    for map may be a bit more complicated than might be expected.
+    need more stack access/manipulation operations (like `swap`,
+    `drop`, `over`, `pick`, `rot`, `roll`, perhaps others, see [Forth
+    stack
+    operators](http://wiki.laptop.org/go/Forth_stack_operators)), as
+    well as `eval` to trigger evaluation of a program. Also note that
+    the code for map may be a bit more complicated than might be
+    expected.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
