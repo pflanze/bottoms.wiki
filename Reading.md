@@ -87,6 +87,7 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 
 [How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1) 
 / ([IOC](http://embed.cs.utah.edu/ioc/), [Clang manual](http://clang.llvm.org/docs/UsersManual.html): `-fsanitize=signed-integer-overflow`, `-fsanitize=unsigned-integer-overflow`, also see `-ftrapv`; LLVM has [Arithmetic with Overflow Intrinsics](http://llvm.org/docs/LangRef.html#arithmetic-with-overflow-intrinsics))
+/ [Fast integer overflow detection](http://kqueue.org/blog/2012/03/16/fast-integer-overflow-detection/), [libo](https://github.com/xiw/libo) ([HN](https://news.ycombinator.com/item?id=8749154)) (see also 2 followup articles, and hint for GCC 5's `__builtin_add_overflow` etc.)
 
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
