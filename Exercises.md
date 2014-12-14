@@ -48,16 +48,20 @@ particular exercise alone, he will first do so himself.
     printing the element that was put onto the stack last also as the
     last item on the line is used. You don't need to follow this
     convention when pretty-printing the stack from your language
-    implementation.)
-
-  - Extend it with a `map` word, which takes a subprogram and a list
-    to operate on and generates a new list with the value that the
-    subprogram gives for each item in the original list.
+    implementation.) Or, `3 dup *` would give `9`.
 
   - Extend it with a way for users to define words from within the
     defined language. What's the minimal syntactical language
     extension (as opposed to just adding new word definitions)
-    necessary to achieve it?
+    necessary to achieve it? Implement `square` using the implemented
+    language.
+
+  - Implement linked lists. This will require `cons`, `car`, `cdr`,
+    and `pair?` as primitives (the latter adding a boolean data type
+    to the language). Implement an `if` primitive, taking a boolean,
+    and "yes" and "no" programs from the stack.
+
+  - Implement `map` from within the implemented language.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
