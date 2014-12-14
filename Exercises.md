@@ -27,14 +27,23 @@ particular exercise alone, he will first do so himself.
 
 - Write a program (in Scheme) that interprets expressions in [Reverse
   Polish
-  notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation). As
-  with the exercise above, rely on Scheme's parser (`read`, or the
+  notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation).
+  This expression language understands constants (numbers) and "words"
+  (operators), as well as "programs" (unevaluated expressions, as
+  [first class](https://en.wikipedia.org/wiki/First-class_object)
+  values). It also has an implicit value stack to put results to and
+  take arguments from. In its basic form it doesn't have variables,
+  the only names are predefined words.
+
+  As with the exercise above, rely on Scheme's parser (`read`, or the
   repl or file loader) to read expressions.
 
-  - Make it evaluate simple expressions like `5 1 2 + 4 * + 3 -`.
+  - Make it evaluate simple arithmetic expressions like `5 1 2 + 4 * +
+    3 -` (this one resulting in `14`). This requires the words `+`,
+    `-`, `*` (and why not also `/`) to be implemented.
 
   - Implement the `dup` word, which creates a duplicate of the last
-    value on the argument stack: evaluation of the program `1 2 dup`
+    value on the value stack: evaluation of the program `1 2 dup`
     should give a stack ending in `1 2 2`. (Here, the convention of
     printing the element that was put onto the stack last also as the
     last item on the line is used. You don't need to follow this
