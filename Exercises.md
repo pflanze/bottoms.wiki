@@ -68,7 +68,8 @@ particular exercise alone, he will first do so himself.
     swapping the last two items, `drop` to drop the last value, `dup1`
     or `over` for duplicating the value behind the last, `dupn` for
     duplicating the nth to last value, perhaps others), as well as
-    `eval` to trigger evaluation of a program.
+    `eval` to trigger evaluation of a program. Also note that the code
+    for map may be a bit more complicated than might be expected.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
