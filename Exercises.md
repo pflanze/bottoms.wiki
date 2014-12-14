@@ -70,9 +70,9 @@ particular exercise alone, he will first do so himself.
     `drop`, `over`, `pick`, `rot`, `roll`, perhaps others, see [Forth
     stack
     operators](http://wiki.laptop.org/go/Forth_stack_operators)), as
-    well as `eval` to trigger evaluation of a program. Also note that
-    the code for map may be a bit more complicated than might be
-    expected.
+    well as `eval` to trigger evaluation of a program. There are two
+    approaches to implementing map (also when doing the same in
+    Scheme), one requiring a bit more code than the other.
 
   - Optional: implement a program (written either in that language, or
     probably rather in Scheme) that translates a subset of Scheme to
