@@ -129,6 +129,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 ([Agda vs. Coq](http://www.reddit.com/r/dependent_types/comments/b0vb7/agda_vs_coq_by_wouter_swierstra_with_some_input/))
 
+(*[Coq: The world's best macro assembler?](http://research.microsoft.com/en-us/um/people/nick/coqasm.pdf)* ([HN](https://news.ycombinator.com/item?id=8752385)))
+
 ([Differences between Agda and Idris](http://stackoverflow.com/questions/9472488/differences-between-agda-and-idris))
 
 [Learn You an Agda](http://williamdemeo.github.io/2014/02/27/learn-you-an-agda/) ([HN](https://news.ycombinator.com/item?id=8688070))
