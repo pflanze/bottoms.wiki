@@ -114,7 +114,7 @@ VM implementation language candidates.
 [Erlang](https://en.wikipedia.org/wiki/Erlang_(programming_language))
 ([Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)))
 ([Clojure](https://en.wikipedia.org/wiki/Clojure))
-([Slate](http://slatelanguage.org/))
+([Slate](http://slatelanguage.org/) ([HN](https://news.ycombinator.com/item?id=8770659)))
 (Forth: see 'Virtual machines')
 
 > <small>(<sup>1</sup> successor of [Qi](https://en.wikipedia.org/wiki/Qi_(programming_language)), after [Mark Tarver, creator of Qi, gives up](http://www.reddit.com/comments/96m23/mark_tarver_creator_of_qi_a_great_although_not/) and then resumes.)</small>
