@@ -92,7 +92,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 ## Functional programming
 
-*[Functional Programming Patterns](http://www.slideshare.net/ScottWlaschin/fp-patterns-buildstufflt) (slides) ([HN](https://news.ycombinator.com/item?id=8676373))*
+*[Functional Programming Patterns](http://www.slideshare.net/ScottWlaschin/fp-patterns-buildstufflt) (slides) ([HN](https://news.ycombinator.com/item?id=8676373))*, [updated](http://www.slideshare.net/ScottWlaschin/fp-patterns-ndc-london2014) ([HN](https://news.ycombinator.com/item?id=8676373))
 
 
 ## Object oriented programming
