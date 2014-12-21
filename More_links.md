@@ -67,6 +67,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 ([Graph of SICP chapters](https://news.ycombinator.com/item?id=8676392))
 
+[How to Design Programs, Second Edition](http://www.ccs.neu.edu/home/matthias/HtDP2e/) ([HN](https://news.ycombinator.com/item?id=8778569))
 
 ## Assemblers
 
