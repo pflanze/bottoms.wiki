@@ -108,7 +108,7 @@ VM implementation language candidates.
 [Agda](https://en.wikipedia.org/wiki/Agda_(programming_language))
 [Cryptol](https://en.wikipedia.org/wiki/Cryptol)
 [Mezzo](http://protz.github.io/mezzo/)
-[Nimrod](http://nimrod-lang.org/)
+[Nim](http://nim-lang.org/) (formerly Nimrod)
 [Shen](http://www.shenlanguage.org/)<small><sup>1</sup></small>
 [Io](https://en.wikipedia.org/wiki/Io_(programming_language))
 [Erlang](https://en.wikipedia.org/wiki/Erlang_(programming_language))
