@@ -181,7 +181,7 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 (*[Type systems and logic](https://codewords.hackerschool.com/issues/one/type-systems-and-logic) (hackerschool) ([HN](https://news.ycombinator.com/item?id=8716539))*)
 
-*[So you want to learn type theory](http://purelytheoretical.com/sywtltt.html)* ([HN](https://news.ycombinator.com/item?id=8780098))
+[So you want to learn type theory](http://purelytheoretical.com/sywtltt.html) ([HN](https://news.ycombinator.com/item?id=8780098))
 
 
 ### Runtime types
