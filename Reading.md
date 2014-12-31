@@ -92,6 +92,8 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
+([rr](http://rr-project.org/) ([HN](https://news.ycombinator.com/item?id=8817954)))
+
 ([‘C and C++ in critical systems’](http://critical.eschertech.com/category/c-and-c-in-critical-systems/): various articles)
 
 
