@@ -83,6 +83,8 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 (*[Option Monads in Rust](http://www.hoverbear.org/2014/08/12/Option-Monads-in-Rust/) ([HN](https://news.ycombinator.com/item?id=8187106))*)
 
 
+(*[Monoids, Functors, Applicatives, and Monads: Main Ideas](http://monadmadness.wordpress.com/2015/01/02/monoids-functors-applicatives-and-monads-10-main-ideas/) ([HN](https://news.ycombinator.com/item?id=8837744))*)
+
 ## C
 
 [How Should You Write a Fast Integer Overflow Check?](http://blog.regehr.org/archives/1139) / [Testing for Integer Overflow in C and C++](http://blog.reverberate.org/2012/12/testing-for-integer-overflow-in-c-and-c.html?m=1) 
