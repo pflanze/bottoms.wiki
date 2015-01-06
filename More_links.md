@@ -79,6 +79,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[An ASM Monad](http://wall.org/~lewis/2013/10/15/asm-monad.html) ([HN](https://news.ycombinator.com/item?id=8735210))*
 
+> *([a brainfuck monad](http://joeyh.name/blog/entry/a_brainfuck_monad/) ([HN](https://news.ycombinator.com/item?id=8787233)))*
 
 ## Scheme / Racket
 
