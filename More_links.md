@@ -81,6 +81,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 > *([a brainfuck monad](http://joeyh.name/blog/entry/a_brainfuck_monad/) ([HN](https://news.ycombinator.com/item?id=8787233)))*
 
+> > *([brainfuck optimization strategies](http://calmerthanyouare.org/2015/01/07/optimizing-brainfuck.html) ([HN](https://news.ycombinator.com/item?id=8850925)))*
+
 ## Scheme / Racket
 
 ([Fluxus: a Scheme engine for (3D) livecoding](https://news.ycombinator.com/item?id=8513532) (HN))
