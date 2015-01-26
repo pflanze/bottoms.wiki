@@ -35,6 +35,15 @@ interesting for the project.
 [ki](http://ki-lang.org/) on top of [sweet.js](http://sweetjs.org/)
 
 
+## Lisps on bare metal
+
+[Movitz](http://www.common-lisp.net/project/movitz/)
+
+([Yalo](https://news.ycombinator.com/item?id=7126818))
+
+[Mezzanine](https://news.ycombinator.com/item?id=8943709)
+
+
 ## VMs
 
 ### Instruction sets
