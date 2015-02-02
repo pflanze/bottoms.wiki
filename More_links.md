@@ -56,6 +56,10 @@ interesting for the project.
 
 *[Z-machine](https://en.wikipedia.org/wiki/Z-machine), [First Infocom Z-machine implemented in hardware (github.com)](https://news.ycombinator.com/item?id=8677696) (HN)* (in Verilog/FPGA)
 
+### random other VMs
+
+[SqueakJS](http://bertfreudenberg.github.io/SqueakJS/) ([HN](https://news.ycombinator.com/item?id=8982251))
+
 ## Transducers
 
 *[Rich Hickey – Inside Transducers [video] (HN)](https://news.ycombinator.com/item?id=8639561)*
