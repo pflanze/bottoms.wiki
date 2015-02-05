@@ -126,3 +126,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 (*[The A-Z of Programming Languages](http://lambda-the-ultimate.org/node/2873)*)
 
+## Programming language 'skins'
+
+### on BEAM (Erlang)
+
+[Elixir](https://en.wikipedia.org/wiki/Elixir_(programming_language)),
+[HN: Metaprogramming Elixir](https://news.ycombinator.com/item?id=9003323)
