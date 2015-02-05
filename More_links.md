@@ -132,3 +132,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Elixir](https://en.wikipedia.org/wiki/Elixir_(programming_language)),
 [HN: Metaprogramming Elixir](https://news.ycombinator.com/item?id=9003323)
+
+## Macro implementations
+
+[Meta-programming JavaScript Using Proxies](http://dzautner.com/meta-programming-javascript-using-proxies/) ([HN](https://news.ycombinator.com/item?id=9002581)) (new Proxy api in ecmascript6)
+
