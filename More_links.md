@@ -43,6 +43,11 @@ interesting for the project.
 
 [Mezzanine](https://news.ycombinator.com/item?id=8943709)
 
+[The Future of the LispM](http://arrdem.com/2014/11/28/the_future_of_the_lispm/) ([HN](https://news.ycombinator.com/item?id=9013669))
+
+[DreamOS](https://web.archive.org/web/20120702085030/http://www.stripedgazelle.org/joey/dreamos.html)
+
+*[Urbit](https://github.com/urbit/urbit) ?*
 
 ## VMs
 
