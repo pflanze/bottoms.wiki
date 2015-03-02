@@ -61,6 +61,10 @@ interesting for the project.
 
 *[Z-machine](https://en.wikipedia.org/wiki/Z-machine), [First Infocom Z-machine implemented in hardware (github.com)](https://news.ycombinator.com/item?id=8677696) (HN)* (in Verilog/FPGA)
 
+[Sweet 16: The 6502 Dream Machine (1977)](http://amigan.1emu.net/kolsen/programming/sweet16.html)
+ ([more detail](http://www.6502.org/source/interpreters/sweet16.htm))
+ ([HN](https://news.ycombinator.com/item?id=9131556))
+
 ### random other VMs
 
 [SqueakJS](http://bertfreudenberg.github.io/SqueakJS/) ([HN](https://news.ycombinator.com/item?id=8982251))
