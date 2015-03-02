@@ -146,3 +146,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Meta-programming JavaScript Using Proxies](http://dzautner.com/meta-programming-javascript-using-proxies/) ([HN](https://news.ycombinator.com/item?id=9002581)) (new Proxy api in ecmascript6)
 
+## Types
+
+### Type inference
+
+[An Explanation of Type Inference for ML/Haskell](http://jozefg.bitbucket.org/posts/2015-02-28-type-inference.html)
+ ([HN](https://news.ycombinator.com/item?id=9130707))
