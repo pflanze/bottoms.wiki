@@ -23,6 +23,7 @@ interesting for the project.
 
 [Getting Started in *Lisp (1991)](https://news.ycombinator.com/item?id=8231985), incl. [Connection Machine Lisp](http://diyhpl.us/~bryan/papers2/paperbot/25aa007a093cd69bbf070e6db9603c3a.pdf) etc.
 
+The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wikipedia.org/wiki/Lustre_programming_language) programming languages
 
 ## Small Lisps
 
@@ -125,6 +126,12 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 ## Object oriented programming
 
 *[Dr. Alan Kay on the Meaning of “Object-Oriented Programming”](http://userpage.fu-berlin.de/~ram/pub/pub_jf47ht81Ht/doc_kay_oop_en) ([HN](https://news.ycombinator.com/item?id=8677350))*
+
+## Programming paradigms
+
+[Synchronous programming language](https://en.wikipedia.org/wiki/Synchronous_programming_language)
+
+[Dataflow programming](https://en.wikipedia.org/wiki/Dataflow_programming)
 
 
 ## More on continuations
