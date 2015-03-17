@@ -127,6 +127,11 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[Dr. Alan Kay on the Meaning of “Object-Oriented Programming”](http://userpage.fu-berlin.de/~ram/pub/pub_jf47ht81Ht/doc_kay_oop_en) ([HN](https://news.ycombinator.com/item?id=8677350))*
 
+## Meta languages
+
+[Haxe](https://en.wikipedia.org/wiki/Haxe)
+
+
 ## Programming paradigms
 
 [Synchronous programming language](https://en.wikipedia.org/wiki/Synchronous_programming_language)
