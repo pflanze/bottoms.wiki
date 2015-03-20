@@ -139,6 +139,10 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 [Dataflow programming](https://en.wikipedia.org/wiki/Dataflow_programming)
 
 
+## More on monads
+
+[php-functional](https://github.com/widmogrod/php-functional)
+
 ## More on continuations
 
 (*[Asynchronous Programming, Monads and Continuations in C#, F# and Scala](http://lambda-the-ultimate.org/node/4117)*)
