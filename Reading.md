@@ -332,6 +332,8 @@ HN discussion)
 
 (*[Lisp in QBASIC](https://news.ycombinator.com/item?id=8076970)*)
 
+[7 lines of code, 3 minutes](http://matt.might.net/articles/implementing-a-programming-language/) ([HN](https://news.ycombinator.com/item?id=9297770)) (not really so much from scratch?)
+
 
 ## Other Scheme implementations
 
