@@ -154,6 +154,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [interactive scientific computing #2 of 2, goldilocks languages](http://graydon2.dreamwidth.org/189377.html) (historical overview with some interesting pointers)
 
+*[Shen: A Sufficiently Advanced Lisp [video] (2014)](https://news.ycombinator.com/item?id=9297665)*
+
 
 ### For S3C
 
