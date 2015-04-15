@@ -27,6 +27,8 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
 
 ## Small Lisps
 
+[Pixie](https://github.com/pixie-lang/pixie) (Clojure-inspired Lisp implemented in/on RPython)
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
