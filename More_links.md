@@ -182,3 +182,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[Wang Tiles and Turing Machines](http://grahamshawcross.com/2012/10/12/wang-tiles-and-turing-machines/)*
 
+## Virtual machines
+
+(* [Implementing a Virtual Machine in C](http://www.blog.felixangell.com/virtual-machine-in-c/), [HN](https://news.ycombinator.com/item?id=9516656) *)
+
