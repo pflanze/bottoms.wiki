@@ -176,3 +176,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [An Explanation of Type Inference for ML/Haskell](http://jozefg.bitbucket.org/posts/2015-02-28-type-inference.html)
  ([HN](https://news.ycombinator.com/item?id=9130707))
+
+
+## Turing machines
+
+*[Wang Tiles and Turing Machines](http://grahamshawcross.com/2012/10/12/wang-tiles-and-turing-machines/)*
+
