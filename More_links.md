@@ -125,6 +125,10 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[omega](https://code.google.com/p/omega/)*
 
+*[Ela](http://elalang.net/)* ([HN](https://news.ycombinator.com/item?id=9554663))
+
+*[Pure](http://purelang.bitbucket.org/)*
+
 
 ## Functional programming
 
