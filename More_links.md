@@ -129,6 +129,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 *[Pure](http://purelang.bitbucket.org/)*
 
+*[Red-lang](http://www.red-lang.org/)* ([HN](https://news.ycombinator.com/item?id=9714679))
 
 ## Functional programming
 
