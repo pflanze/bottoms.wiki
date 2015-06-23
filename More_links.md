@@ -74,6 +74,9 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
  ([more detail](http://www.6502.org/source/interpreters/sweet16.htm))
  ([HN](https://news.ycombinator.com/item?id=9131556))
 
+[Mu](http://akkartik.github.io/mu/) ([HN](https://news.ycombinator.com/item?id=9765537))
+
+
 ### random other VMs
 
 [SqueakJS](http://bertfreudenberg.github.io/SqueakJS/) ([HN](https://news.ycombinator.com/item?id=8982251))
