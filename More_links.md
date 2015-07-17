@@ -29,6 +29,8 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
 
 [Pixie](https://github.com/pixie-lang/pixie) (Clojure-inspired Lisp implemented in/on RPython)
 
+*[A fast Lisp interpreter in Dart](http://www.oki-osk.jp/esc/dart/lisp-en.html) ([HN](https://news.ycombinator.com/item?id=9903332))*
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
