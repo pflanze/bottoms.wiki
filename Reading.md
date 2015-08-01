@@ -106,7 +106,7 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 [PreScheme](https://en.wikipedia.org/wiki/PreScheme)([paper](http://mumble.net/~kelsey/papers/prescheme.ps.gz), [other papers](http://www.coyotos.org/pipermail/bitc-dev/2004-October/000003.html)):
 VM implementation language candidates.
 
-*[VLISP](http://www.softwarepreservation.org/projects/LISP/vlisp/) for an old implementation in ASM, then its [own variant of PreScheme](http://repository.readscheme.org/ftp/papers/vlisp-lasc/prescheme.pdf).*
+*[VLISP](http://www.softwarepreservation.org/projects/LISP/vlisp/) for an old implementation in ASM, then its [own variant of PreScheme](http://repository.readscheme.org/ftp/papers/vlisp-lasc/prescheme.pdf).* [HN post](https://news.ycombinator.com/item?id=9987770) mentioning it.
 
 [Idris](https://en.wikipedia.org/wiki/Idris_(programming_language))
 [Agda](https://en.wikipedia.org/wiki/Agda_(programming_language))
