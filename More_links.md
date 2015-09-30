@@ -161,6 +161,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [php-functional](https://github.com/widmogrod/php-functional)
 
+[IO monad realized in 1965](http://okmij.org/ftp/Computation/IO-monad-history.html) ([HN](https://news.ycombinator.com/item?id=10305936))
+
 ## More on continuations
 
 (*[Asynchronous Programming, Monads and Continuations in C#, F# and Scala](http://lambda-the-ultimate.org/node/4117)*)
