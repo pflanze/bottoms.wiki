@@ -79,6 +79,10 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
 [Mu](http://akkartik.github.io/mu/) ([HN](https://news.ycombinator.com/item?id=9765537))
 
 
+### LLVM
+
+[Swift Intermediate Language: LLVM conference slides (pdf)](http://llvm.org/devmtg/2015-10/slides/GroffLattner-SILHighLevelIR.pdf) ([HN](https://news.ycombinator.com/item?id=10485405)); Rust [HIR](https://github.com/rust-lang/rfcs/blob/master/text/1191-hir.md), [MIR](https://github.com/rust-lang/rfcs/blob/master/text/1211-mir.md).
+
 ### random other VMs
 
 [SqueakJS](http://bertfreudenberg.github.io/SqueakJS/) ([HN](https://news.ycombinator.com/item?id=8982251))
