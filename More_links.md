@@ -109,6 +109,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [How to Design Programs, Second Edition](http://www.ccs.neu.edu/home/matthias/HtDP2e/) ([HN](https://news.ycombinator.com/item?id=8778569))
 
+[Annotated Version of John McCarthy’s Paper on Lisp (fermatslibrary.com)](http://fermatslibrary.com/s/recursive-functions-of-symbolic-expressions-and-their-computation-by-machine) ([HN](https://news.ycombinator.com/item?id=10501892))
+
+
 ## Assemblers
 
 ### in Lisp
