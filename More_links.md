@@ -31,6 +31,10 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
 
 *[A fast Lisp interpreter in Dart](http://www.oki-osk.jp/esc/dart/lisp-en.html) ([HN](https://news.ycombinator.com/item?id=9903332))*
 
+([Kashmir](https://owickstrom.github.io/kashmir/), "a statically typed
+LISPy language that compiles to native code using Go"
+([HN](https://news.ycombinator.com/item?id=10569994)))
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
