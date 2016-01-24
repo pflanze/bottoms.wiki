@@ -132,6 +132,8 @@ VM implementation language candidates.
 ([BitC](https://en.wikipedia.org/wiki/BitC): abandoned. Possibly
 interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
+[COGENT: Certified Compilation for a Functional Systems Language](http://arxiv.org/abs/1601.05520) ([lobsters](https://lobste.rs/s/pohvuv/cogent_certified_compilation_for_a_functional_systems_language))
+
 ([Rust for C++ programmers](http://featherweightmusings.blogspot.co.uk/search/label/rust-for-c))
 
 ([Agda vs. Coq](http://www.reddit.com/r/dependent_types/comments/b0vb7/agda_vs_coq_by_wouter_swierstra_with_some_input/))
