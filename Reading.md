@@ -146,7 +146,7 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [Arc](https://en.wikipedia.org/wiki/Arc_(programming_language))
 
-*[Kernel](http://web.cs.wpi.edu/~jshutt/kernel.html)*
+*[Kernel](http://web.cs.wpi.edu/~jshutt/kernel.html)*, [klisp](http://klisp.org/)
 
 [Programming Language Development: The Past 5 Years](https://news.ycombinator.com/item?id=3128166)
 
