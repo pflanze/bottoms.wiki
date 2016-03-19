@@ -252,6 +252,9 @@ Inferno
 
 Papers and memos on the [Interlisp-D](https://en.wikipedia.org/wiki/Interlisp) VM in the [Xerox Alto source code](http://xeroxalto.computerhistory.org/xerox_alto_file_system_archive.html) archive
 
+[UCB CS294: Virtual Machines and Managed Runtimes](http://www.wolczko.com/CS294/) ([HN](https://news.ycombinator.com/item?id=11316306))
+
+
 ## Secure operating systems
 
 [seL4](http://www.ertos.nicta.com.au/research/sel4/) ([Wikipedia](https://en.wikipedia.org/wiki/SeL4), recent paper: [Comprehensive formal verification of an OS microkernel](http://www.nicta.com.au/pub?doc=7371))
