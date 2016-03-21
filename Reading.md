@@ -254,6 +254,8 @@ Papers and memos on the [Interlisp-D](https://en.wikipedia.org/wiki/Interlisp) V
 
 [UCB CS294: Virtual Machines and Managed Runtimes](http://www.wolczko.com/CS294/) ([HN](https://news.ycombinator.com/item?id=11316306))
 
+[LuaJIT 2.0 intellectual property disclosure](http://lua-users.org/lists/lua-l/2009-11/msg00089.html) ([HN](https://news.ycombinator.com/item?id=11322060))
+
 
 ## Secure operating systems
 
