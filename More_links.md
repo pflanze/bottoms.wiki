@@ -64,6 +64,13 @@ LISPy language that compiles to native code using Go"
 [Game Oriented Assembly Lisp](https://en.wikipedia.org/wiki/Game_Oriented_Assembly_Lisp)
 
 
+## Lispy skins
+
+[Lisp Flavoured Erlang (LFE)](https://github.com/rvirding/lfe), [lfe.io](http://lfe.io/)
+
+[LFGo: Lisp-Flavoured Go](https://bitbucket.org/ktg/lfgo) ([HN](https://news.ycombinator.com/item?id=11332095))
+
+
 ## VMs
 
 ### Instruction sets
