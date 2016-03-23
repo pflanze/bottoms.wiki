@@ -172,6 +172,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 *[Categories from scratch](http://staff.science.uva.nl/~poss/categories-from-scratch.html) ([HN](https://news.ycombinator.com/item?id=7735064))*
 
+[Extensional Higher Order Prolog](https://billwadge.wordpress.com/2016/01/18/extensional-higher-order-prolog/) ([HN](https://news.ycombinator.com/item?id=11342591))
+
 
 ## Types
 
