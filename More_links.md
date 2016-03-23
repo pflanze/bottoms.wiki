@@ -122,6 +122,10 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Annotated Version of John McCarthy’s Paper on Lisp (fermatslibrary.com)](http://fermatslibrary.com/s/recursive-functions-of-symbolic-expressions-and-their-computation-by-machine) ([HN](https://news.ycombinator.com/item?id=10501892))
 
+### Odd languages
+
+[Piet](http://www.dangermouse.net/esoteric/piet.html)
+
 
 ## Assemblers
 
