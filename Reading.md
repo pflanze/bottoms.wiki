@@ -92,6 +92,8 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 / [Fast integer overflow detection](http://kqueue.org/blog/2012/03/16/fast-integer-overflow-detection/), [libo](https://github.com/xiw/libo) ([HN](https://news.ycombinator.com/item?id=8749154)) (see also 2 followup articles, and hint for GCC 5's `__builtin_add_overflow` etc.)
 / ([The Performance Cost of Integer Overflow Checking](http://danluu.com/integer-overflow/) ([HN](https://news.ycombinator.com/item?id=8765714)))
 
+Integer overflow discussion in Rust: [0560-integer-overflow](https://github.com/rust-lang/rfcs/blob/master/text/0560-integer-overflow.md)
+
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
 ([rr](http://rr-project.org/) ([HN](https://news.ycombinator.com/item?id=8817954)))
