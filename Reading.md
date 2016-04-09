@@ -100,6 +100,8 @@ Integer overflow discussion in Rust: [0560-integer-overflow](https://github.com/
 
 ([‘C and C++ in critical systems’](http://critical.eschertech.com/category/c-and-c-in-critical-systems/): various articles)
 
+*[Tis-interpreter – find subtle bugs in programs written in standard C](https://github.com/TrustInSoft/tis-interpreter) ([HN](https://news.ycombinator.com/item?id=11446153))*
+
 
 ## Programming languages
 
