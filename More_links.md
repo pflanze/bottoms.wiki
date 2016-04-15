@@ -35,6 +35,8 @@ The [Esterel](https://en.wikipedia.org/wiki/Esterel) and [Lustre](https://en.wik
 LISPy language that compiles to native code using Go"
 ([HN](https://news.ycombinator.com/item?id=10569994)))
 
+[Scheme 9 from Empty Space - A Guide to Implementing Scheme in C](http://www.t3x.org/s9book/index.html), [Scheme 9 from Empty Space](http://www.t3x.org/s9fes/)
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
