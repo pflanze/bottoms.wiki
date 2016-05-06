@@ -215,6 +215,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 [An Explanation of Type Inference for ML/Haskell](http://jozefg.bitbucket.org/posts/2015-02-28-type-inference.html)
  ([HN](https://news.ycombinator.com/item?id=9130707))
 
+[Inference Convergence algorithm in Julia](http://juliacomputing.com/blog/2016/04/04/inference-convergence.html)
+
 
 ## Turing machines
 
