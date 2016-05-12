@@ -210,6 +210,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 ## Types
 
+[The Expression Problem and its solutions](http://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/) (Eli Bendersky) ([HN](https://news.ycombinator.com/item?id=11683379)) (*Most of the mainstream programming languages don't provide good tools to add both new types and new operations to an existing system without having to change existing code. This is called the "expression problem".*)
+
 ### Type inference
 
 [An Explanation of Type Inference for ML/Haskell](http://jozefg.bitbucket.org/posts/2015-02-28-type-inference.html)
