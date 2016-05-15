@@ -228,3 +228,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 (* [Implementing a Virtual Machine in C](http://www.blog.felixangell.com/virtual-machine-in-c/), [HN](https://news.ycombinator.com/item?id=9516656) *)
 
+
+## Assembly 
+
+[A fundamental introduction to x86 assembly programming](https://www.nayuki.io/page/a-fundamental-introduction-to-x86-assembly-programming), alternatives in [HN](https://news.ycombinator.com/item?id=11698136)
+
