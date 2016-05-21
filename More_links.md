@@ -37,6 +37,8 @@ LISPy language that compiles to native code using Go"
 
 [Scheme 9 from Empty Space - A Guide to Implementing Scheme in C](http://www.t3x.org/s9book/index.html), [Scheme 9 from Empty Space](http://www.t3x.org/s9fes/)
 
+[PLisp](http://www.flownet.com/ron/plisp.html) (Apple II, i.e. 6502) (mentioned on [HN](https://news.ycombinator.com/item?id=11744340))
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
