@@ -235,3 +235,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [A fundamental introduction to x86 assembly programming](https://www.nayuki.io/page/a-fundamental-introduction-to-x86-assembly-programming), alternatives in [HN](https://news.ycombinator.com/item?id=11698136)
 
+
+## Various
+
+The frozen [TUNES project wiki](http://tunes.org/cliki/) for even more links (some of them potentially useful).
