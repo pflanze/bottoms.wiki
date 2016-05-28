@@ -39,6 +39,8 @@ LISPy language that compiles to native code using Go"
 
 [PLisp](http://www.flownet.com/ron/plisp.html) (Apple II, i.e. 6502) (mentioned on [HN](https://news.ycombinator.com/item?id=11744340))
 
+[uLisp - Lisp for the Arduino](http://www.ulisp.com/) ([HN](https://news.ycombinator.com/item?id=11777662))
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
