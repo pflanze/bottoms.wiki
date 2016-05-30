@@ -63,6 +63,7 @@ users pay if the compiler developers don't invest the time to
 
 *[Kali Scheme](http://community.schemewiki.org/kali-scheme/)*
 
+
 ## Input/output, sequencing
 
 *[Programming with Managed Time](http://research.microsoft.com/pubs/211297/managedtime.pdf) ([HN](https://news.ycombinator.com/item?id=7702796), [LtU](http://lambda-the-ultimate.org/node/4910))*; *[Programming with Managed Time (essay + videos)](http://research.microsoft.com/en-us/people/smcdirm/managedtime.aspx?2) ([HN](https://news.ycombinator.com/item?id=8223955))*
@@ -84,6 +85,7 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 
 
 (*[Monoids, Functors, Applicatives, and Monads: Main Ideas](http://monadmadness.wordpress.com/2015/01/02/monoids-functors-applicatives-and-monads-10-main-ideas/) ([HN](https://news.ycombinator.com/item?id=8837744))*)
+
 
 ## C
 
