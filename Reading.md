@@ -214,6 +214,10 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 *[Reflex DSL: Automating Formal Proofs for Reactive Systems](http://goto.ucsd.edu/reflex/) ([HN](https://news.ycombinator.com/item?id=7926974))*
 
+### Proof-carrying code
+
+[Wikipedia](https://en.wikipedia.org/wiki/Proof-carrying_code)
+
 
 ## Denotational semantics
 
