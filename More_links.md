@@ -41,6 +41,8 @@ LISPy language that compiles to native code using Go"
 
 [uLisp - Lisp for the Arduino](http://www.ulisp.com/) ([HN](https://news.ycombinator.com/item?id=11777662))
 
+[Bone Lisp](https://github.com/wolfgangj/bone-lisp/) ([HN](https://news.ycombinator.com/item?id=11853355))
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
