@@ -43,6 +43,8 @@ LISPy language that compiles to native code using Go"
 
 [Bone Lisp](https://github.com/wolfgangj/bone-lisp/) ([HN](https://news.ycombinator.com/item?id=11853355))
 
+[Sild is a lisp dialect](http://blog.jfo.click/sild-is-a-lisp-dialect/) ([HN](https://news.ycombinator.com/item?id=11842776)) (intepreted, in C)
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
