@@ -159,8 +159,8 @@ yet):</small>
   (no dependent type system?)</small>
 
 - <small>[CCured](http://www.cs.berkeley.edu/~necula/Papers/ccured_popl02.pdf)
-  (neither?, abandoned except for a [reanimation attempt](https://github.com/CTSRD-CHERI/ccured))</small>
-
+  (neither?, abandoned except for a [reanimation attempt](https://github.com/CTSRD-CHERI/ccured))
+  (revived as [Checked C](http://research.microsoft.com/en-us/projects/checkedc/) ([HN](https://news.ycombinator.com/item?id=11899925)) ?)</small>
 
 
 Questions & Answers
