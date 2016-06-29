@@ -132,6 +132,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Annotated Version of John McCarthy’s Paper on Lisp (fermatslibrary.com)](http://fermatslibrary.com/s/recursive-functions-of-symbolic-expressions-and-their-computation-by-machine) ([HN](https://news.ycombinator.com/item?id=10501892))
 
+[How to implement a programming language in JavaScript](http://lisperator.net/pltut/) ([HN](https://news.ycombinator.com/item?id=11998581))
+
+
 ### Odd languages
 
 [Piet](http://www.dangermouse.net/esoteric/piet.html)
