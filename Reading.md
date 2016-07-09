@@ -96,6 +96,8 @@ also see *[Extensible Effects: an alternative to Monad Transformers](http://okmi
 
 Integer overflow discussion in Rust: [0560-integer-overflow](https://github.com/rust-lang/rfcs/blob/master/text/0560-integer-overflow.md). Also, [Myths and Legends about Integer Overflow in Rust](http://huonw.github.io/blog/2016/04/myths-and-legends-about-integer-overflow-in-rust/) ([HN](https://news.ycombinator.com/item?id=11595398)).
 
+*[Understanding Integer Overflow in C/C++ (pdf, 2012)](http://www.cs.utah.edu/~regehr/papers/tosem15.pdf) ([HN](https://news.ycombinator.com/item?id=12060956))*
+
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
 ([rr](http://rr-project.org/) ([HN](https://news.ycombinator.com/item?id=8817954)))
