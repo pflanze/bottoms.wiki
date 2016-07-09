@@ -47,6 +47,8 @@ LISPy language that compiles to native code using Go"
 
 [esp-lisp (lisp interpeter for a ESP8266)](https://github.com/yesco/esp-lisp)
 
+[PicoLisp](http://picolisp.com/wiki/?home)
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
