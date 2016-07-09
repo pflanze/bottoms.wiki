@@ -45,6 +45,8 @@ LISPy language that compiles to native code using Go"
 
 [Sild is a lisp dialect](http://blog.jfo.click/sild-is-a-lisp-dialect/) ([HN](https://news.ycombinator.com/item?id=11842776)) (intepreted, in C)
 
+[esp-lisp (lisp interpeter for a ESP8266)](https://github.com/yesco/esp-lisp)
+
 ### to JavaScript
 
 [Wisp](https://github.com/Gozala/wisp)
