@@ -138,6 +138,7 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [How to implement a programming language in JavaScript](http://lisperator.net/pltut/) ([HN](https://news.ycombinator.com/item?id=11998581))
 
+[Category Theory for the Sciences](http://category-theory.mitpress.mit.edu/) ([HN](https://news.ycombinator.com/item?id=12149424))
 
 ### Odd languages
 
