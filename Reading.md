@@ -201,6 +201,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 [So you want to learn type theory](http://purelytheoretical.com/sywtltt.html) ([HN](https://news.ycombinator.com/item?id=8780098))
 
+[Types (Gist)](https://gist.github.com/garybernhardt/122909856b570c5c457a6cd674795a9c?) ([HN](https://news.ycombinator.com/item?id=12349384))
+
 
 ### Runtime types
 
