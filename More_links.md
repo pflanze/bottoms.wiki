@@ -140,6 +140,9 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Category Theory for the Sciences](http://category-theory.mitpress.mit.edu/) ([HN](https://news.ycombinator.com/item?id=12149424))
 
+[Terra](http://terralang.org/) (C-like language embedded in Lua, kind of a Prescheme for Lua)
+
+
 ### Odd languages
 
 [Piet](http://www.dangermouse.net/esoteric/piet.html)
