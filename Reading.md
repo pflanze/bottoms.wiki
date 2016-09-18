@@ -98,6 +98,8 @@ Integer overflow discussion in Rust: [0560-integer-overflow](https://github.com/
 
 *[Understanding Integer Overflow in C/C++ (pdf, 2012)](http://www.cs.utah.edu/~regehr/papers/tosem15.pdf) ([HN](https://news.ycombinator.com/item?id=12060956))*
 
+[Vulnerabilities Induced by Migrating to 64-Bit Platforms (PDF)](https://www.tu-braunschweig.de/Medien-DB/sec/pubs/2016-ccs.pdf) ([HN](https://news.ycombinator.com/item?id=12524980))
+
 *([C-Reduce](http://embed.cs.utah.edu/creduce/))*
 
 ([rr](http://rr-project.org/) ([HN](https://news.ycombinator.com/item?id=8817954)))
