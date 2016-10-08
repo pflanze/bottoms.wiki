@@ -168,6 +168,8 @@ interesting 'Retrospective Thoughts on BitC' mailing list posts.)
 
 *[Shen: A Sufficiently Advanced Lisp [video] (2014)](https://news.ycombinator.com/item?id=9297665)*
 
+*[Kicking the tires of Shen Prolog](https://bluishcoder.co.nz/2016/08/30/kicking-the-tires-of-shen-prolog.html)* (from [A gentle introduction to Prolog (HN)](https://news.ycombinator.com/item?id=12667486))
+
 
 ### For S3C
 
