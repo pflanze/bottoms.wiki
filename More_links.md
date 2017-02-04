@@ -142,6 +142,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [Terra](http://terralang.org/) (C-like language embedded in Lua, kind of a Prescheme for Lua)
 
+[Scratching Forth, a compiler from Forth to Scratch](https://scratch.mit.edu/discuss/topic/213122/) ([HN](https://news.ycombinator.com/item?id=13564754))
+
 
 ### Odd languages
 
