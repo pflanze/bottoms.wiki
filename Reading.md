@@ -363,6 +363,8 @@ HN discussion)
 
 [7 lines of code, 3 minutes](http://matt.might.net/articles/implementing-a-programming-language/) ([HN](https://news.ycombinator.com/item?id=9297770)) (not really so much from scratch?)
 
+[Building a LISP from scratch with Swift](https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/) ([HN](https://news.ycombinator.com/item?id=13575357))
+
 
 ## Other Scheme implementations
 
