@@ -170,6 +170,13 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 > > *([brainfuck optimization strategies](http://calmerthanyouare.org/2015/01/07/optimizing-brainfuck.html) ([HN](https://news.ycombinator.com/item?id=8850925)))*
 
+### JITs
+
+Adventures in JIT compilation (Brainfuck) [HN](https://news.ycombinator.com/item?id=13938935),
+[part1](http://eli.thegreenplace.net/2017/adventures-in-jit-compilation-part-1-an-interpreter/),
+[part2](http://eli.thegreenplace.net/2017/adventures-in-jit-compilation-part-2-an-x64-jit.html)
+
+
 ## Scheme / Racket
 
 ([Fluxus: a Scheme engine for (3D) livecoding](https://news.ycombinator.com/item?id=8513532) (HN))
