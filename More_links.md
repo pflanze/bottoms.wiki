@@ -162,6 +162,8 @@ Go](http://nelhagedebugsshit.tumblr.com/post/84342207533/things-i-learned-writin
 
 [lithium](https://github.com/nathell/lithium/) (assembler for x86, using Clojure S-expressions)
 
+[L2](https://github.com/murisi/L2) ([HN](https://news.ycombinator.com/item?id=14526789))
+
 ### other
 
 *[An ASM Monad](http://wall.org/~lewis/2013/10/15/asm-monad.html) ([HN](https://news.ycombinator.com/item?id=8735210))*
