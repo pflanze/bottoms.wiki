@@ -33,6 +33,8 @@ name behind it in parens so that others could chat to you about it?
 
 ([Nand2Tetris - Building a Modern Computer from First Principles](http://www.nand2tetris.org/course.php) (the [Cambridge Programmer's Study Group](http://www.meetup.com/Cambridge-Programmers-Study-Group/) is working through this course))
 
+    * [Build a Modern Computer from First Principles: Nand to Tetris Part II](https://www.coursera.org/learn/nand2tetris2) ([HN](https://news.ycombinator.com/item?id=14526344))
+
 
 ## Testing
 
