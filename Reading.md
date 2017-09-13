@@ -367,6 +367,8 @@ HN discussion)
 
 [Building a LISP from scratch with Swift](https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/) ([HN](https://news.ycombinator.com/item?id=13575357))
 
+[Mal – Make a Lisp, in 68 languages (github.com)](https://github.com/kanaka/mal) ([HN](https://news.ycombinator.com/item?id=15226110))
+
 
 ## Other Scheme implementations
 
