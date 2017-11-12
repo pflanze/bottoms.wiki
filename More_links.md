@@ -77,6 +77,8 @@ LISPy language that compiles to native code using Go"
 
 [Game Oriented Assembly Lisp](https://en.wikipedia.org/wiki/Game_Oriented_Assembly_Lisp)
 
+[WAM-CL: Common Lisp in Prolog (groups.google.com)](https://groups.google.com/forum/?_escaped_fragment_=msg/comp.lang.prolog/85jyECdWTxc/l-yQ19kPAAAJ#!msg/comp.lang.prolog/85jyECdWTxc/l-yQ19kPAAAJ) ([HN](https://news.ycombinator.com/item?id=15680787), [Github](https://github.com/TeamSPoon/wam_common_lisp))
+
 
 ## Lispy skins
 
