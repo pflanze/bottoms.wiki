@@ -369,6 +369,8 @@ HN discussion)
 
 [Mal – Make a Lisp, in 68 languages (github.com)](https://github.com/kanaka/mal) ([HN](https://news.ycombinator.com/item?id=15226110))
 
+[Lisp in less than 200 lines of C (carld.github.io)](https://carld.github.io/2017/06/20/lisp-in-less-than-200-lines-of-c.html)  ([HN](https://news.ycombinator.com/item?id=15781883))
+
 
 ## Other Scheme implementations
 
